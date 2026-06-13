@@ -1,0 +1,2576 @@
+Folder PATH listing for volume BOSALAN
+Volume serial number is 38E1-67E7
+D:.
+³   .gitignore
+³   filesTree.txt
+³   index.html
+³   LICENSE
+³   package-lock.json
+³   package.json
+³   README.md
+³   tsconfig.json
+³   vite.config.ts
+³   
+ÃÄÄÄnode_modules
+³   ³   .package-lock.json
+³   ³   
+³   ÃÄÄÄ.bin
+³   ³       esbuild
+³   ³       esbuild.cmd
+³   ³       esbuild.ps1
+³   ³       nanoid
+³   ³       nanoid.cmd
+³   ³       nanoid.ps1
+³   ³       rollup
+³   ³       rollup.cmd
+³   ³       rollup.ps1
+³   ³       tsc
+³   ³       tsc.cmd
+³   ³       tsc.ps1
+³   ³       tsserver
+³   ³       tsserver.cmd
+³   ³       tsserver.ps1
+³   ³       vite
+³   ³       vite.cmd
+³   ³       vite.ps1
+³   ³       
+³   ÃÄÄÄ.vite
+³   ³   ÀÄÄÄdeps
+³   ³           package.json
+³   ³           three.js
+³   ³           three.js.map
+³   ³           _metadata.json
+³   ³           
+³   ÃÄÄÄ@esbuild
+³   ³   ÀÄÄÄwin32-x64
+³   ³           esbuild.exe
+³   ³           package.json
+³   ³           README.md
+³   ³           
+³   ÃÄÄÄ@rollup
+³   ³   ÃÄÄÄrollup-win32-x64-gnu
+³   ³   ³       package.json
+³   ³   ³       README.md
+³   ³   ³       rollup.win32-x64-gnu.node
+³   ³   ³       
+³   ³   ÀÄÄÄrollup-win32-x64-msvc
+³   ³           package.json
+³   ³           README.md
+³   ³           rollup.win32-x64-msvc.node
+³   ³           
+³   ÃÄÄÄ@tweenjs
+³   ³   ÀÄÄÄtween.js
+³   ³       ³   LICENSE
+³   ³       ³   package.json
+³   ³       ³   README.md
+³   ³       ³   
+³   ³       ÀÄÄÄdist
+³   ³               tween.amd.js
+³   ³               tween.cjs
+³   ³               tween.d.ts
+³   ³               tween.esm.js
+³   ³               tween.umd.js
+³   ³               
+³   ÃÄÄÄ@types
+³   ³   ÃÄÄÄestree
+³   ³   ³       flow.d.ts
+³   ³   ³       index.d.ts
+³   ³   ³       LICENSE
+³   ³   ³       package.json
+³   ³   ³       README.md
+³   ³   ³       
+³   ³   ÃÄÄÄstats.js
+³   ³   ³       index.d.ts
+³   ³   ³       LICENSE
+³   ³   ³       package.json
+³   ³   ³       README.md
+³   ³   ³       
+³   ³   ÃÄÄÄthree
+³   ³   ³   ³   index.d.ts
+³   ³   ³   ³   LICENSE
+³   ³   ³   ³   package.json
+³   ³   ³   ³   README.md
+³   ³   ³   ³   
+³   ³   ³   ÃÄÄÄbuild
+³   ³   ³   ³       three.d.cts
+³   ³   ³   ³       three.module.d.ts
+³   ³   ³   ³       three.module.min.d.ts
+³   ³   ³   ³       
+³   ³   ³   ÃÄÄÄexamples
+³   ³   ³   ³   ÀÄÄÄjsm
+³   ³   ³   ³       ³   Addons.d.ts
+³   ³   ³   ³       ³   
+³   ³   ³   ³       ÃÄÄÄanimation
+³   ³   ³   ³       ³       AnimationClipCreator.d.ts
+³   ³   ³   ³       ³       CCDIKSolver.d.ts
+³   ³   ³   ³       ³       MMDAnimationHelper.d.ts
+³   ³   ³   ³       ³       MMDPhysics.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄcameras
+³   ³   ³   ³       ³       CinematicCamera.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄcapabilities
+³   ³   ³   ³       ³       WebGL.d.ts
+³   ³   ³   ³       ³       WebGPU.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄcontrols
+³   ³   ³   ³       ³       ArcballControls.d.ts
+³   ³   ³   ³       ³       DragControls.d.ts
+³   ³   ³   ³       ³       FirstPersonControls.d.ts
+³   ³   ³   ³       ³       FlyControls.d.ts
+³   ³   ³   ³       ³       MapControls.d.ts
+³   ³   ³   ³       ³       OrbitControls.d.ts
+³   ³   ³   ³       ³       PointerLockControls.d.ts
+³   ³   ³   ³       ³       TrackballControls.d.ts
+³   ³   ³   ³       ³       TransformControls.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄcsm
+³   ³   ³   ³       ³       CSM.d.ts
+³   ³   ³   ³       ³       CSMFrustum.d.ts
+³   ³   ³   ³       ³       CSMHelper.d.ts
+³   ³   ³   ³       ³       CSMShader.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄcurves
+³   ³   ³   ³       ³       CurveExtras.d.ts
+³   ³   ³   ³       ³       NURBSCurve.d.ts
+³   ³   ³   ³       ³       NURBSSurface.d.ts
+³   ³   ³   ³       ³       NURBSUtils.d.ts
+³   ³   ³   ³       ³       NURBSVolume.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄdeprecated
+³   ³   ³   ³       ³       Geometry.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄeffects
+³   ³   ³   ³       ³       AnaglyphEffect.d.ts
+³   ³   ³   ³       ³       AsciiEffect.d.ts
+³   ³   ³   ³       ³       OutlineEffect.d.ts
+³   ³   ³   ³       ³       ParallaxBarrierEffect.d.ts
+³   ³   ³   ³       ³       PeppersGhostEffect.d.ts
+³   ³   ³   ³       ³       StereoEffect.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄenvironments
+³   ³   ³   ³       ³       DebugEnvironment.d.ts
+³   ³   ³   ³       ³       RoomEnvironment.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄexporters
+³   ³   ³   ³       ³       DRACOExporter.d.ts
+³   ³   ³   ³       ³       EXRExporter.d.ts
+³   ³   ³   ³       ³       GLTFExporter.d.ts
+³   ³   ³   ³       ³       KTX2Exporter.d.ts
+³   ³   ³   ³       ³       MMDExporter.d.ts
+³   ³   ³   ³       ³       OBJExporter.d.ts
+³   ³   ³   ³       ³       PLYExporter.d.ts
+³   ³   ³   ³       ³       STLExporter.d.ts
+³   ³   ³   ³       ³       USDZExporter.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄgeometries
+³   ³   ³   ³       ³       BoxLineGeometry.d.ts
+³   ³   ³   ³       ³       ConvexGeometry.d.ts
+³   ³   ³   ³       ³       DecalGeometry.d.ts
+³   ³   ³   ³       ³       ParametricGeometries.d.ts
+³   ³   ³   ³       ³       ParametricGeometry.d.ts
+³   ³   ³   ³       ³       RoundedBoxGeometry.d.ts
+³   ³   ³   ³       ³       SDFGeometryGenerator.d.ts
+³   ³   ³   ³       ³       TeapotGeometry.d.ts
+³   ³   ³   ³       ³       TextGeometry.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄhelpers
+³   ³   ³   ³       ³       LightProbeHelper.d.ts
+³   ³   ³   ³       ³       OctreeHelper.d.ts
+³   ³   ³   ³       ³       PositionalAudioHelper.d.ts
+³   ³   ³   ³       ³       RectAreaLightHelper.d.ts
+³   ³   ³   ³       ³       TextureHelper.d.ts
+³   ³   ³   ³       ³       VertexNormalsHelper.d.ts
+³   ³   ³   ³       ³       VertexTangentsHelper.d.ts
+³   ³   ³   ³       ³       ViewHelper.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄinteractive
+³   ³   ³   ³       ³       HTMLMesh.d.ts
+³   ³   ³   ³       ³       InteractiveGroup.d.ts
+³   ³   ³   ³       ³       SelectionBox.d.ts
+³   ³   ³   ³       ³       SelectionHelper.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄlibs
+³   ³   ³   ³       ³       fflate.module.d.ts
+³   ³   ³   ³       ³       lil-gui.module.min.d.ts
+³   ³   ³   ³       ³       meshopt_decoder.module.d.ts
+³   ³   ³   ³       ³       stats.module.d.ts
+³   ³   ³   ³       ³       tween.module.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄlights
+³   ³   ³   ³       ³       IESSpotLight.d.ts
+³   ³   ³   ³       ³       LightProbeGenerator.d.ts
+³   ³   ³   ³       ³       RectAreaLightUniformsLib.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄlines
+³   ³   ³   ³       ³       Line2.d.ts
+³   ³   ³   ³       ³       LineGeometry.d.ts
+³   ³   ³   ³       ³       LineMaterial.d.ts
+³   ³   ³   ³       ³       LineSegments2.d.ts
+³   ³   ³   ³       ³       LineSegmentsGeometry.d.ts
+³   ³   ³   ³       ³       Wireframe.d.ts
+³   ³   ³   ³       ³       WireframeGeometry2.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄloaders
+³   ³   ³   ³       ³       3DMLoader.d.ts
+³   ³   ³   ³       ³       3MFLoader.d.ts
+³   ³   ³   ³       ³       AMFLoader.d.ts
+³   ³   ³   ³       ³       BVHLoader.d.ts
+³   ³   ³   ³       ³       ColladaLoader.d.ts
+³   ³   ³   ³       ³       DDSLoader.d.ts
+³   ³   ³   ³       ³       DRACOLoader.d.ts
+³   ³   ³   ³       ³       EXRLoader.d.ts
+³   ³   ³   ³       ³       FBXLoader.d.ts
+³   ³   ³   ³       ³       FontLoader.d.ts
+³   ³   ³   ³       ³       GCodeLoader.d.ts
+³   ³   ³   ³       ³       GLTFLoader.d.ts
+³   ³   ³   ³       ³       HDRCubeTextureLoader.d.ts
+³   ³   ³   ³       ³       IESLoader.d.ts
+³   ³   ³   ³       ³       KMZLoader.d.ts
+³   ³   ³   ³       ³       KTX2Loader.d.ts
+³   ³   ³   ³       ³       KTXLoader.d.ts
+³   ³   ³   ³       ³       LDrawLoader.d.ts
+³   ³   ³   ³       ³       LogLuvLoader.d.ts
+³   ³   ³   ³       ³       LottieLoader.d.ts
+³   ³   ³   ³       ³       LUT3dlLoader.d.ts
+³   ³   ³   ³       ³       LUTCubeLoader.d.ts
+³   ³   ³   ³       ³       LWOLoader.d.ts
+³   ³   ³   ³       ³       MaterialXLoader.d.ts
+³   ³   ³   ³       ³       MD2Loader.d.ts
+³   ³   ³   ³       ³       MDDLoader.d.ts
+³   ³   ³   ³       ³       MMDLoader.d.ts
+³   ³   ³   ³       ³       MTLLoader.d.ts
+³   ³   ³   ³       ³       NRRDLoader.d.ts
+³   ³   ³   ³       ³       OBJLoader.d.ts
+³   ³   ³   ³       ³       PCDLoader.d.ts
+³   ³   ³   ³       ³       PDBLoader.d.ts
+³   ³   ³   ³       ³       PLYLoader.d.ts
+³   ³   ³   ³       ³       PVRLoader.d.ts
+³   ³   ³   ³       ³       RGBELoader.d.ts
+³   ³   ³   ³       ³       RGBMLoader.d.ts
+³   ³   ³   ³       ³       STLLoader.d.ts
+³   ³   ³   ³       ³       SVGLoader.d.ts
+³   ³   ³   ³       ³       TDSLoader.d.ts
+³   ³   ³   ³       ³       TGALoader.d.ts
+³   ³   ³   ³       ³       TIFFLoader.d.ts
+³   ³   ³   ³       ³       TiltLoader.d.ts
+³   ³   ³   ³       ³       TTFLoader.d.ts
+³   ³   ³   ³       ³       USDZLoader.d.ts
+³   ³   ³   ³       ³       VOXLoader.d.ts
+³   ³   ³   ³       ³       VRMLLoader.d.ts
+³   ³   ³   ³       ³       VTKLoader.d.ts
+³   ³   ³   ³       ³       XYZLoader.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄmaterials
+³   ³   ³   ³       ³       MeshGouraudMaterial.d.ts
+³   ³   ³   ³       ³       MeshPostProcessingMaterial.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄmath
+³   ³   ³   ³       ³       Capsule.d.ts
+³   ³   ³   ³       ³       ColorConverter.d.ts
+³   ³   ³   ³       ³       ConvexHull.d.ts
+³   ³   ³   ³       ³       ImprovedNoise.d.ts
+³   ³   ³   ³       ³       Lut.d.ts
+³   ³   ³   ³       ³       MeshSurfaceSampler.d.ts
+³   ³   ³   ³       ³       OBB.d.ts
+³   ³   ³   ³       ³       Octree.d.ts
+³   ³   ³   ³       ³       SimplexNoise.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄmisc
+³   ³   ³   ³       ³       ConvexObjectBreaker.d.ts
+³   ³   ³   ³       ³       GPUComputationRenderer.d.ts
+³   ³   ³   ³       ³       Gyroscope.d.ts
+³   ³   ³   ³       ³       MD2Character.d.ts
+³   ³   ³   ³       ³       MD2CharacterComplex.d.ts
+³   ³   ³   ³       ³       MorphAnimMesh.d.ts
+³   ³   ³   ³       ³       MorphBlendMesh.d.ts
+³   ³   ³   ³       ³       ProgressiveLightMap.d.ts
+³   ³   ³   ³       ³       RollerCoaster.d.ts
+³   ³   ³   ³       ³       Timer.d.ts
+³   ³   ³   ³       ³       TubePainter.d.ts
+³   ³   ³   ³       ³       Volume.d.ts
+³   ³   ³   ³       ³       VolumeSlice.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄmodifiers
+³   ³   ³   ³       ³       CurveModifier.d.ts
+³   ³   ³   ³       ³       EdgeSplitModifier.d.ts
+³   ³   ³   ³       ³       SimplifyModifier.d.ts
+³   ³   ³   ³       ³       TessellateModifier.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄnodes
+³   ³   ³   ³       ³   ³   Nodes.d.ts
+³   ³   ³   ³       ³   ³   
+³   ³   ³   ³       ³   ÃÄÄÄaccessors
+³   ³   ³   ³       ³   ³       AccessorsUtils.d.ts
+³   ³   ³   ³       ³   ³       BatchNode.d.ts
+³   ³   ³   ³       ³   ³       BitangentNode.d.ts
+³   ³   ³   ³       ³   ³       BufferNode.d.ts
+³   ³   ³   ³       ³   ³       CameraNode.d.ts
+³   ³   ³   ³       ³   ³       ClippingNode.d.ts
+³   ³   ³   ³       ³   ³       CubeTextureNode.d.ts
+³   ³   ³   ³       ³   ³       InstanceNode.d.ts
+³   ³   ³   ³       ³   ³       MaterialNode.d.ts
+³   ³   ³   ³       ³   ³       MaterialReferenceNode.d.ts
+³   ³   ³   ³       ³   ³       ModelNode.d.ts
+³   ³   ³   ³       ³   ³       ModelViewProjectionNode.d.ts
+³   ³   ³   ³       ³   ³       NormalNode.d.ts
+³   ³   ³   ³       ³   ³       Object3DNode.d.ts
+³   ³   ³   ³       ³   ³       PointUVNode.d.ts
+³   ³   ³   ³       ³   ³       PositionNode.d.ts
+³   ³   ³   ³       ³   ³       ReferenceNode.d.ts
+³   ³   ³   ³       ³   ³       ReflectVectorNode.d.ts
+³   ³   ³   ³       ³   ³       RendererReferenceNode.d.ts
+³   ³   ³   ³       ³   ³       SkinningNode.d.ts
+³   ³   ³   ³       ³   ³       StorageBufferNode.d.ts
+³   ³   ³   ³       ³   ³       TangentNode.d.ts
+³   ³   ³   ³       ³   ³       TextureBicubicNode.d.ts
+³   ³   ³   ³       ³   ³       TextureNode.d.ts
+³   ³   ³   ³       ³   ³       UniformsNode.d.ts
+³   ³   ³   ³       ³   ³       UserDataNode.d.ts
+³   ³   ³   ³       ³   ³       UVNode.d.ts
+³   ³   ³   ³       ³   ³       VertexColorNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄcode
+³   ³   ³   ³       ³   ³       CodeNode.d.ts
+³   ³   ³   ³       ³   ³       ExpressionNode.d.ts
+³   ³   ³   ³       ³   ³       FunctionCallNode.d.ts
+³   ³   ³   ³       ³   ³       FunctionNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄcore
+³   ³   ³   ³       ³   ³       AssignNode.d.ts
+³   ³   ³   ³       ³   ³       AttributeNode.d.ts
+³   ³   ³   ³       ³   ³       BypassNode.d.ts
+³   ³   ³   ³       ³   ³       CacheNode.d.ts
+³   ³   ³   ³       ³   ³       constants.d.ts
+³   ³   ³   ³       ³   ³       ConstNode.d.ts
+³   ³   ³   ³       ³   ³       ContextNode.d.ts
+³   ³   ³   ³       ³   ³       IndexNode.d.ts
+³   ³   ³   ³       ³   ³       InputNode.d.ts
+³   ³   ³   ³       ³   ³       LightingModel.d.ts
+³   ³   ³   ³       ³   ³       Node.d.ts
+³   ³   ³   ³       ³   ³       NodeAttribute.d.ts
+³   ³   ³   ³       ³   ³       NodeBuilder.d.ts
+³   ³   ³   ³       ³   ³       NodeCache.d.ts
+³   ³   ³   ³       ³   ³       NodeCode.d.ts
+³   ³   ³   ³       ³   ³       NodeFrame.d.ts
+³   ³   ³   ³       ³   ³       NodeFunction.d.ts
+³   ³   ³   ³       ³   ³       NodeFunctionInput.d.ts
+³   ³   ³   ³       ³   ³       NodeKeywords.d.ts
+³   ³   ³   ³       ³   ³       NodeParser.d.ts
+³   ³   ³   ³       ³   ³       NodeUniform.d.ts
+³   ³   ³   ³       ³   ³       NodeUtils.d.ts
+³   ³   ³   ³       ³   ³       NodeVar.d.ts
+³   ³   ³   ³       ³   ³       NodeVarying.d.ts
+³   ³   ³   ³       ³   ³       OutputStructNode.d.ts
+³   ³   ³   ³       ³   ³       PropertyNode.d.ts
+³   ³   ³   ³       ³   ³       StackNode.d.ts
+³   ³   ³   ³       ³   ³       TempNode.d.ts
+³   ³   ³   ³       ³   ³       UniformNode.d.ts
+³   ³   ³   ³       ³   ³       VarNode.d.ts
+³   ³   ³   ³       ³   ³       VaryingNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄdisplay
+³   ³   ³   ³       ³   ³       AfterImageNode.d.ts
+³   ³   ³   ³       ³   ³       AnamorphicNode.d.ts
+³   ³   ³   ³       ³   ³       BlendModeNode.d.ts
+³   ³   ³   ³       ³   ³       ColorAdjustmentNode.d.ts
+³   ³   ³   ³       ³   ³       ColorSpaceNode.d.ts
+³   ³   ³   ³       ³   ³       FrontFacingNode.d.ts
+³   ³   ³   ³       ³   ³       GaussianBlurNode.d.ts
+³   ³   ³   ³       ³   ³       NormalMapNode.d.ts
+³   ³   ³   ³       ³   ³       PassNode.d.ts
+³   ³   ³   ³       ³   ³       PosterizeNode.d.ts
+³   ³   ³   ³       ³   ³       ToneMappingNode.d.ts
+³   ³   ³   ³       ³   ³       ViewportDepthNode.d.ts
+³   ³   ³   ³       ³   ³       ViewportDepthTextureNode.d.ts
+³   ³   ³   ³       ³   ³       ViewportNode.d.ts
+³   ³   ³   ³       ³   ³       ViewportSharedTextureNode.d.ts
+³   ³   ³   ³       ³   ³       ViewportTextureNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄfog
+³   ³   ³   ³       ³   ³       FogExp2Node.d.ts
+³   ³   ³   ³       ³   ³       FogNode.d.ts
+³   ³   ³   ³       ³   ³       FogRangeNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄfunctions
+³   ³   ³   ³       ³   ³   ³   PhongLightingModel.d.ts
+³   ³   ³   ³       ³   ³   ³   PhysicalLightingModel.d.ts
+³   ³   ³   ³       ³   ³   ³   ShadowMaskModel.d.ts
+³   ³   ³   ³       ³   ³   ³   
+³   ³   ³   ³       ³   ³   ÃÄÄÄBSDF
+³   ³   ³   ³       ³   ³   ³       BRDF_GGX.d.ts
+³   ³   ³   ³       ³   ³   ³       BRDF_Lambert.d.ts
+³   ³   ³   ³       ³   ³   ³       BRDF_Sheen.d.ts
+³   ³   ³   ³       ³   ³   ³       DFGApprox.d.ts
+³   ³   ³   ³       ³   ³   ³       D_GGX.d.ts
+³   ³   ³   ³       ³   ³   ³       D_GGX_Anisotropic.d.ts
+³   ³   ³   ³       ³   ³   ³       F_Schlick.d.ts
+³   ³   ³   ³       ³   ³   ³       V_GGX_SmithCorrelated.d.ts
+³   ³   ³   ³       ³   ³   ³       V_GGX_SmithCorrelated_Anisotropic.d.ts
+³   ³   ³   ³       ³   ³   ³       
+³   ³   ³   ³       ³   ³   ÀÄÄÄmaterial
+³   ³   ³   ³       ³   ³           getGeometryRoughness.d.ts
+³   ³   ³   ³       ³   ³           getRoughness.d.ts
+³   ³   ³   ³       ³   ³           
+³   ³   ³   ³       ³   ÃÄÄÄgeometry
+³   ³   ³   ³       ³   ³       RangeNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄgpgpu
+³   ³   ³   ³       ³   ³       ComputeNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄlighting
+³   ³   ³   ³       ³   ³       AnalyticLightNode.d.ts
+³   ³   ³   ³       ³   ³       AONode.d.ts
+³   ³   ³   ³       ³   ³       EnvironmentNode.d.ts
+³   ³   ³   ³       ³   ³       HemisphereLightNode.d.ts
+³   ³   ³   ³       ³   ³       IrradianceNode.d.ts
+³   ³   ³   ³       ³   ³       LightingContextNode.d.ts
+³   ³   ³   ³       ³   ³       LightingNode.d.ts
+³   ³   ³   ³       ³   ³       LightsNode.d.ts
+³   ³   ³   ³       ³   ³       LightUtils.d.ts
+³   ³   ³   ³       ³   ³       PointLightNode.d.ts
+³   ³   ³   ³       ³   ³       SpotLightNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄloaders
+³   ³   ³   ³       ³   ³       NodeLoader.d.ts
+³   ³   ³   ³       ³   ³       NodeMaterialLoader.d.ts
+³   ³   ³   ³       ³   ³       NodeObjectLoader.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄmaterials
+³   ³   ³   ³       ³   ³       LineBasicNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       Materials.d.ts
+³   ³   ³   ³       ³   ³       MeshBasicNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       MeshNormalNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       MeshPhongNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       MeshPhysicalNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       MeshSSSNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       MeshStandardNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       NodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       PointsNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       ShadowNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       SpriteNodeMaterial.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄmaterialx
+³   ³   ³   ³       ³   ³   ³   MaterialXNodes.d.ts
+³   ³   ³   ³       ³   ³   ³   
+³   ³   ³   ³       ³   ³   ÀÄÄÄlib
+³   ³   ³   ³       ³   ³           mx_hsv.d.ts
+³   ³   ³   ³       ³   ³           mx_noise.d.ts
+³   ³   ³   ³       ³   ³           mx_transform_color.d.ts
+³   ³   ³   ³       ³   ³           
+³   ³   ³   ³       ³   ÃÄÄÄmath
+³   ³   ³   ³       ³   ³       CondNode.d.ts
+³   ³   ³   ³       ³   ³       HashNode.d.ts
+³   ³   ³   ³       ³   ³       MathNode.d.ts
+³   ³   ³   ³       ³   ³       MathUtils.d.ts
+³   ³   ³   ³       ³   ³       OperatorNode.d.ts
+³   ³   ³   ³       ³   ³       TriNoise3D.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄpmrem
+³   ³   ³   ³       ³   ³       PMREMNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄprocedural
+³   ³   ³   ³       ³   ³       CheckerNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÃÄÄÄshadernode
+³   ³   ³   ³       ³   ³       ShaderNode.d.ts
+³   ³   ³   ³       ³   ³       
+³   ³   ³   ³       ³   ÀÄÄÄutils
+³   ³   ³   ³       ³           ArrayElementNode.d.ts
+³   ³   ³   ³       ³           ConvertNode.d.ts
+³   ³   ³   ³       ³           DiscardNode.d.ts
+³   ³   ³   ³       ³           EquirectUVNode.d.ts
+³   ³   ³   ³       ³           JoinNode.d.ts
+³   ³   ³   ³       ³           MatcapUVNode.d.ts
+³   ³   ³   ³       ³           MaxMipLevelNode.d.ts
+³   ³   ³   ³       ³           OscNode.d.ts
+³   ³   ³   ³       ³           ReflectorNode.d.ts
+³   ³   ³   ³       ³           RemapNode.d.ts
+³   ³   ³   ³       ³           RotateNode.d.ts
+³   ³   ³   ³       ³           RotateUVNode.d.ts
+³   ³   ³   ³       ³           SplitNode.d.ts
+³   ³   ³   ³       ³           SpriteSheetUVNode.d.ts
+³   ³   ³   ³       ³           StoargeArrayElementNode.d.ts
+³   ³   ³   ³       ³           TimerNode.d.ts
+³   ³   ³   ³       ³           TriplanarTexturesNode.d.ts
+³   ³   ³   ³       ³           
+³   ³   ³   ³       ÃÄÄÄobjects
+³   ³   ³   ³       ³       GroundedSkybox.d.ts
+³   ³   ³   ³       ³       Lensflare.d.ts
+³   ³   ³   ³       ³       MarchingCubes.d.ts
+³   ³   ³   ³       ³       QuadMesh.d.ts
+³   ³   ³   ³       ³       Reflector.d.ts
+³   ³   ³   ³       ³       ReflectorForSSRPass.d.ts
+³   ³   ³   ³       ³       Refractor.d.ts
+³   ³   ³   ³       ³       ShadowMesh.d.ts
+³   ³   ³   ³       ³       Sky.d.ts
+³   ³   ³   ³       ³       Water.d.ts
+³   ³   ³   ³       ³       Water2.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄphysics
+³   ³   ³   ³       ³       AmmoPhysics.d.ts
+³   ³   ³   ³       ³       JoltPhysics.d.ts
+³   ³   ³   ³       ³       RapierPhysics.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄpostprocessing
+³   ³   ³   ³       ³       AfterimagePass.d.ts
+³   ³   ³   ³       ³       BloomPass.d.ts
+³   ³   ³   ³       ³       BokehPass.d.ts
+³   ³   ³   ³       ³       ClearPass.d.ts
+³   ³   ³   ³       ³       CubeTexturePass.d.ts
+³   ³   ³   ³       ³       DotScreenPass.d.ts
+³   ³   ³   ³       ³       EffectComposer.d.ts
+³   ³   ³   ³       ³       FilmPass.d.ts
+³   ³   ³   ³       ³       GlitchPass.d.ts
+³   ³   ³   ³       ³       GTAOPass.d.ts
+³   ³   ³   ³       ³       HalftonePass.d.ts
+³   ³   ³   ³       ³       LUTPass.d.ts
+³   ³   ³   ³       ³       MaskPass.d.ts
+³   ³   ³   ³       ³       OutlinePass.d.ts
+³   ³   ³   ³       ³       OutputPass.d.ts
+³   ³   ³   ³       ³       Pass.d.ts
+³   ³   ³   ³       ³       RenderPass.d.ts
+³   ³   ³   ³       ³       RenderPixelatedPass.d.ts
+³   ³   ³   ³       ³       RenderTransitionPass.d.ts
+³   ³   ³   ³       ³       SAOPass.d.ts
+³   ³   ³   ³       ³       SavePass.d.ts
+³   ³   ³   ³       ³       ShaderPass.d.ts
+³   ³   ³   ³       ³       SMAAPass.d.ts
+³   ³   ³   ³       ³       SSAARenderPass.d.ts
+³   ³   ³   ³       ³       SSAOPass.d.ts
+³   ³   ³   ³       ³       SSRPass.d.ts
+³   ³   ³   ³       ³       TAARenderPass.d.ts
+³   ³   ³   ³       ³       TexturePass.d.ts
+³   ³   ³   ³       ³       UnrealBloomPass.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄrenderers
+³   ³   ³   ³       ³   ³   CSS2DRenderer.d.ts
+³   ³   ³   ³       ³   ³   CSS3DRenderer.d.ts
+³   ³   ³   ³       ³   ³   Projector.d.ts
+³   ³   ³   ³       ³   ³   SVGRenderer.d.ts
+³   ³   ³   ³       ³   ³   
+³   ³   ³   ³       ³   ÃÄÄÄcommon
+³   ³   ³   ³       ³   ³   ³   Backend.d.ts
+³   ³   ³   ³       ³   ³   ³   Color4.d.ts
+³   ³   ³   ³       ³   ³   ³   Info.d.ts
+³   ³   ³   ³       ³   ³   ³   PostProcessing.d.ts
+³   ³   ³   ³       ³   ³   ³   Renderer.d.ts
+³   ³   ³   ³       ³   ³   ³   StorageTexture.d.ts
+³   ³   ³   ³       ³   ³   ³   
+³   ³   ³   ³       ³   ³   ÀÄÄÄextras
+³   ³   ³   ³       ³   ³           PMREMGenerator.d.ts
+³   ³   ³   ³       ³   ³           
+³   ³   ³   ³       ³   ÃÄÄÄwebgl
+³   ³   ³   ³       ³   ³   ³   WebGLBackend.d.ts
+³   ³   ³   ³       ³   ³   ³   
+³   ³   ³   ³       ³   ³   ÀÄÄÄnodes
+³   ³   ³   ³       ³   ³           SlotNode.d.ts
+³   ³   ³   ³       ³   ³           WebGLNodeBuilder.d.ts
+³   ³   ³   ³       ³   ³           WebGLNodes.d.ts
+³   ³   ³   ³       ³   ³           
+³   ³   ³   ³       ³   ÀÄÄÄwebgpu
+³   ³   ³   ³       ³           WebGPUBackend.d.ts
+³   ³   ³   ³       ³           WebGPURenderer.d.ts
+³   ³   ³   ³       ³           
+³   ³   ³   ³       ÃÄÄÄshaders
+³   ³   ³   ³       ³       ACESFilmicToneMappingShader.d.ts
+³   ³   ³   ³       ³       AfterimageShader.d.ts
+³   ³   ³   ³       ³       BasicShader.d.ts
+³   ³   ³   ³       ³       BleachBypassShader.d.ts
+³   ³   ³   ³       ³       BlendShader.d.ts
+³   ³   ³   ³       ³       BokehShader.d.ts
+³   ³   ³   ³       ³       BokehShader2.d.ts
+³   ³   ³   ³       ³       BrightnessContrastShader.d.ts
+³   ³   ³   ³       ³       ColorCorrectionShader.d.ts
+³   ³   ³   ³       ³       ColorifyShader.d.ts
+³   ³   ³   ³       ³       ConvolutionShader.d.ts
+³   ³   ³   ³       ³       CopyShader.d.ts
+³   ³   ³   ³       ³       DepthLimitedBlurShader.d.ts
+³   ³   ³   ³       ³       DigitalGlitch.d.ts
+³   ³   ³   ³       ³       DOFMipMapShader.d.ts
+³   ³   ³   ³       ³       DotScreenShader.d.ts
+³   ³   ³   ³       ³       ExposureShader.d.ts
+³   ³   ³   ³       ³       FilmShader.d.ts
+³   ³   ³   ³       ³       FocusShader.d.ts
+³   ³   ³   ³       ³       FreiChenShader.d.ts
+³   ³   ³   ³       ³       FXAAShader.d.ts
+³   ³   ³   ³       ³       GammaCorrectionShader.d.ts
+³   ³   ³   ³       ³       GodRaysShader.d.ts
+³   ³   ³   ³       ³       GTAOShader.d.ts
+³   ³   ³   ³       ³       HalftoneShader.d.ts
+³   ³   ³   ³       ³       HorizontalBlurShader.d.ts
+³   ³   ³   ³       ³       HorizontalTiltShiftShader.d.ts
+³   ³   ³   ³       ³       HueSaturationShader.d.ts
+³   ³   ³   ³       ³       KaleidoShader.d.ts
+³   ³   ³   ³       ³       LuminosityHighPassShader.d.ts
+³   ³   ³   ³       ³       LuminosityShader.d.ts
+³   ³   ³   ³       ³       MirrorShader.d.ts
+³   ³   ³   ³       ³       MMDToonShader.d.ts
+³   ³   ³   ³       ³       NormalMapShader.d.ts
+³   ³   ³   ³       ³       OutputShader.d.ts
+³   ³   ³   ³       ³       PoissonDenoiseShader.d.ts
+³   ³   ³   ³       ³       RGBShiftShader.d.ts
+³   ³   ³   ³       ³       SAOShader.d.ts
+³   ³   ³   ³       ³       SepiaShader.d.ts
+³   ³   ³   ³       ³       SMAAShader.d.ts
+³   ³   ³   ³       ³       SobelOperatorShader.d.ts
+³   ³   ³   ³       ³       SSAOShader.d.ts
+³   ³   ³   ³       ³       SSRShader.d.ts
+³   ³   ³   ³       ³       SubsurfaceScatteringShader.d.ts
+³   ³   ³   ³       ³       TechnicolorShader.d.ts
+³   ³   ³   ³       ³       ToonShader.d.ts
+³   ³   ³   ³       ³       TriangleBlurShader.d.ts
+³   ³   ³   ³       ³       UnpackDepthRGBAShader.d.ts
+³   ³   ³   ³       ³       VelocityShader.d.ts
+³   ³   ³   ³       ³       VerticalBlurShader.d.ts
+³   ³   ³   ³       ³       VerticalTiltShiftShader.d.ts
+³   ³   ³   ³       ³       VignetteShader.d.ts
+³   ³   ³   ³       ³       VolumeShader.d.ts
+³   ³   ³   ³       ³       WaterRefractionShader.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄtextures
+³   ³   ³   ³       ³       FlakesTexture.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄtranspiler
+³   ³   ³   ³       ³       AST.d.ts
+³   ³   ³   ³       ³       GLSLDecoder.d.ts
+³   ³   ³   ³       ³       ShaderToyDecoder.d.ts
+³   ³   ³   ³       ³       Transpiler.d.ts
+³   ³   ³   ³       ³       TSLEncoder.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÃÄÄÄutils
+³   ³   ³   ³       ³       BufferGeometryUtils.d.ts
+³   ³   ³   ³       ³       CameraUtils.d.ts
+³   ³   ³   ³       ³       GeometryCompressionUtils.d.ts
+³   ³   ³   ³       ³       GeometryUtils.d.ts
+³   ³   ³   ³       ³       GPUStatsPanel.d.ts
+³   ³   ³   ³       ³       LDrawUtils.d.ts
+³   ³   ³   ³       ³       PackedPhongMaterial.d.ts
+³   ³   ³   ³       ³       SceneUtils.d.ts
+³   ³   ³   ³       ³       ShadowMapViewer.d.ts
+³   ³   ³   ³       ³       SkeletonUtils.d.ts
+³   ³   ³   ³       ³       SortUtils.d.ts
+³   ³   ³   ³       ³       TextureUtils.d.ts
+³   ³   ³   ³       ³       UVsDebug.d.ts
+³   ³   ³   ³       ³       WorkerPool.d.ts
+³   ³   ³   ³       ³       
+³   ³   ³   ³       ÀÄÄÄwebxr
+³   ³   ³   ³               ARButton.d.ts
+³   ³   ³   ³               OculusHandModel.d.ts
+³   ³   ³   ³               OculusHandPointerModel.d.ts
+³   ³   ³   ³               Text2D.d.ts
+³   ³   ³   ³               VRButton.d.ts
+³   ³   ³   ³               XRButton.d.ts
+³   ³   ³   ³               XRControllerModelFactory.d.ts
+³   ³   ³   ³               XREstimatedLight.d.ts
+³   ³   ³   ³               XRHandMeshModel.d.ts
+³   ³   ³   ³               XRHandModelFactory.d.ts
+³   ³   ³   ³               XRHandPrimitiveModel.d.ts
+³   ³   ³   ³               XRPlanes.d.ts
+³   ³   ³   ³               
+³   ³   ³   ÀÄÄÄsrc
+³   ³   ³       ³   constants.d.ts
+³   ³   ³       ³   Three.d.ts
+³   ³   ³       ³   Three.Legacy.d.ts
+³   ³   ³       ³   utils.d.ts
+³   ³   ³       ³   
+³   ³   ³       ÃÄÄÄanimation
+³   ³   ³       ³   ³   AnimationAction.d.ts
+³   ³   ³       ³   ³   AnimationClip.d.ts
+³   ³   ³       ³   ³   AnimationMixer.d.ts
+³   ³   ³       ³   ³   AnimationObjectGroup.d.ts
+³   ³   ³       ³   ³   AnimationUtils.d.ts
+³   ³   ³       ³   ³   KeyframeTrack.d.ts
+³   ³   ³       ³   ³   PropertyBinding.d.ts
+³   ³   ³       ³   ³   PropertyMixer.d.ts
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÀÄÄÄtracks
+³   ³   ³       ³           BooleanKeyframeTrack.d.ts
+³   ³   ³       ³           ColorKeyframeTrack.d.ts
+³   ³   ³       ³           NumberKeyframeTrack.d.ts
+³   ³   ³       ³           QuaternionKeyframeTrack.d.ts
+³   ³   ³       ³           StringKeyframeTrack.d.ts
+³   ³   ³       ³           VectorKeyframeTrack.d.ts
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄaudio
+³   ³   ³       ³       Audio.d.ts
+³   ³   ³       ³       AudioAnalyser.d.ts
+³   ³   ³       ³       AudioContext.d.ts
+³   ³   ³       ³       AudioListener.d.ts
+³   ³   ³       ³       PositionalAudio.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcameras
+³   ³   ³       ³       ArrayCamera.d.ts
+³   ³   ³       ³       Camera.d.ts
+³   ³   ³       ³       CubeCamera.d.ts
+³   ³   ³       ³       OrthographicCamera.d.ts
+³   ³   ³       ³       PerspectiveCamera.d.ts
+³   ³   ³       ³       StereoCamera.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcore
+³   ³   ³       ³       BufferAttribute.d.ts
+³   ³   ³       ³       BufferGeometry.d.ts
+³   ³   ³       ³       Clock.d.ts
+³   ³   ³       ³       EventDispatcher.d.ts
+³   ³   ³       ³       GLBufferAttribute.d.ts
+³   ³   ³       ³       InstancedBufferAttribute.d.ts
+³   ³   ³       ³       InstancedBufferGeometry.d.ts
+³   ³   ³       ³       InstancedInterleavedBuffer.d.ts
+³   ³   ³       ³       InterleavedBuffer.d.ts
+³   ³   ³       ³       InterleavedBufferAttribute.d.ts
+³   ³   ³       ³       Layers.d.ts
+³   ³   ³       ³       Object3D.d.ts
+³   ³   ³       ³       Raycaster.d.ts
+³   ³   ³       ³       RenderTarget.d.ts
+³   ³   ³       ³       Uniform.d.ts
+³   ³   ³       ³       UniformsGroup.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄextras
+³   ³   ³       ³   ³   DataUtils.d.ts
+³   ³   ³       ³   ³   Earcut.d.ts
+³   ³   ³       ³   ³   ImageUtils.d.ts
+³   ³   ³       ³   ³   PMREMGenerator.d.ts
+³   ³   ³       ³   ³   ShapeUtils.d.ts
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÃÄÄÄcore
+³   ³   ³       ³   ³       Curve.d.ts
+³   ³   ³       ³   ³       CurvePath.d.ts
+³   ³   ³       ³   ³       Interpolations.d.ts
+³   ³   ³       ³   ³       Path.d.ts
+³   ³   ³       ³   ³       Shape.d.ts
+³   ³   ³       ³   ³       ShapePath.d.ts
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÀÄÄÄcurves
+³   ³   ³       ³           ArcCurve.d.ts
+³   ³   ³       ³           CatmullRomCurve3.d.ts
+³   ³   ³       ³           CubicBezierCurve.d.ts
+³   ³   ³       ³           CubicBezierCurve3.d.ts
+³   ³   ³       ³           Curves.d.ts
+³   ³   ³       ³           EllipseCurve.d.ts
+³   ³   ³       ³           LineCurve.d.ts
+³   ³   ³       ³           LineCurve3.d.ts
+³   ³   ³       ³           QuadraticBezierCurve.d.ts
+³   ³   ³       ³           QuadraticBezierCurve3.d.ts
+³   ³   ³       ³           SplineCurve.d.ts
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄgeometries
+³   ³   ³       ³       BoxGeometry.d.ts
+³   ³   ³       ³       CapsuleGeometry.d.ts
+³   ³   ³       ³       CircleGeometry.d.ts
+³   ³   ³       ³       ConeGeometry.d.ts
+³   ³   ³       ³       CylinderGeometry.d.ts
+³   ³   ³       ³       DodecahedronGeometry.d.ts
+³   ³   ³       ³       EdgesGeometry.d.ts
+³   ³   ³       ³       ExtrudeGeometry.d.ts
+³   ³   ³       ³       Geometries.d.ts
+³   ³   ³       ³       IcosahedronGeometry.d.ts
+³   ³   ³       ³       LatheGeometry.d.ts
+³   ³   ³       ³       OctahedronGeometry.d.ts
+³   ³   ³       ³       PlaneGeometry.d.ts
+³   ³   ³       ³       PolyhedronGeometry.d.ts
+³   ³   ³       ³       RingGeometry.d.ts
+³   ³   ³       ³       ShapeGeometry.d.ts
+³   ³   ³       ³       SphereGeometry.d.ts
+³   ³   ³       ³       TetrahedronGeometry.d.ts
+³   ³   ³       ³       TorusGeometry.d.ts
+³   ³   ³       ³       TorusKnotGeometry.d.ts
+³   ³   ³       ³       TubeGeometry.d.ts
+³   ³   ³       ³       WireframeGeometry.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄhelpers
+³   ³   ³       ³       ArrowHelper.d.ts
+³   ³   ³       ³       AxesHelper.d.ts
+³   ³   ³       ³       Box3Helper.d.ts
+³   ³   ³       ³       BoxHelper.d.ts
+³   ³   ³       ³       CameraHelper.d.ts
+³   ³   ³       ³       DirectionalLightHelper.d.ts
+³   ³   ³       ³       GridHelper.d.ts
+³   ³   ³       ³       HemisphereLightHelper.d.ts
+³   ³   ³       ³       PlaneHelper.d.ts
+³   ³   ³       ³       PointLightHelper.d.ts
+³   ³   ³       ³       PolarGridHelper.d.ts
+³   ³   ³       ³       SkeletonHelper.d.ts
+³   ³   ³       ³       SpotLightHelper.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄlights
+³   ³   ³       ³       AmbientLight.d.ts
+³   ³   ³       ³       DirectionalLight.d.ts
+³   ³   ³       ³       DirectionalLightShadow.d.ts
+³   ³   ³       ³       HemisphereLight.d.ts
+³   ³   ³       ³       Light.d.ts
+³   ³   ³       ³       LightProbe.d.ts
+³   ³   ³       ³       LightShadow.d.ts
+³   ³   ³       ³       PointLight.d.ts
+³   ³   ³       ³       PointLightShadow.d.ts
+³   ³   ³       ³       RectAreaLight.d.ts
+³   ³   ³       ³       SpotLight.d.ts
+³   ³   ³       ³       SpotLightShadow.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄloaders
+³   ³   ³       ³       AnimationLoader.d.ts
+³   ³   ³       ³       AudioLoader.d.ts
+³   ³   ³       ³       BufferGeometryLoader.d.ts
+³   ³   ³       ³       Cache.d.ts
+³   ³   ³       ³       CompressedTextureLoader.d.ts
+³   ³   ³       ³       CubeTextureLoader.d.ts
+³   ³   ³       ³       DataTextureLoader.d.ts
+³   ³   ³       ³       FileLoader.d.ts
+³   ³   ³       ³       ImageBitmapLoader.d.ts
+³   ³   ³       ³       ImageLoader.d.ts
+³   ³   ³       ³       Loader.d.ts
+³   ³   ³       ³       LoaderUtils.d.ts
+³   ³   ³       ³       LoadingManager.d.ts
+³   ³   ³       ³       MaterialLoader.d.ts
+³   ³   ³       ³       ObjectLoader.d.ts
+³   ³   ³       ³       TextureLoader.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄmaterials
+³   ³   ³       ³       LineBasicMaterial.d.ts
+³   ³   ³       ³       LineDashedMaterial.d.ts
+³   ³   ³       ³       Material.d.ts
+³   ³   ³       ³       Materials.d.ts
+³   ³   ³       ³       MeshBasicMaterial.d.ts
+³   ³   ³       ³       MeshDepthMaterial.d.ts
+³   ³   ³       ³       MeshDistanceMaterial.d.ts
+³   ³   ³       ³       MeshLambertMaterial.d.ts
+³   ³   ³       ³       MeshMatcapMaterial.d.ts
+³   ³   ³       ³       MeshNormalMaterial.d.ts
+³   ³   ³       ³       MeshPhongMaterial.d.ts
+³   ³   ³       ³       MeshPhysicalMaterial.d.ts
+³   ³   ³       ³       MeshStandardMaterial.d.ts
+³   ³   ³       ³       MeshToonMaterial.d.ts
+³   ³   ³       ³       PointsMaterial.d.ts
+³   ³   ³       ³       RawShaderMaterial.d.ts
+³   ³   ³       ³       ShaderMaterial.d.ts
+³   ³   ³       ³       ShadowMaterial.d.ts
+³   ³   ³       ³       SpriteMaterial.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄmath
+³   ³   ³       ³   ³   Box2.d.ts
+³   ³   ³       ³   ³   Box3.d.ts
+³   ³   ³       ³   ³   Color.d.ts
+³   ³   ³       ³   ³   ColorManagement.d.ts
+³   ³   ³       ³   ³   Cylindrical.d.ts
+³   ³   ³       ³   ³   Euler.d.ts
+³   ³   ³       ³   ³   Frustum.d.ts
+³   ³   ³       ³   ³   Interpolant.d.ts
+³   ³   ³       ³   ³   Line3.d.ts
+³   ³   ³       ³   ³   MathUtils.d.ts
+³   ³   ³       ³   ³   Matrix3.d.ts
+³   ³   ³       ³   ³   Matrix4.d.ts
+³   ³   ³       ³   ³   Plane.d.ts
+³   ³   ³       ³   ³   Quaternion.d.ts
+³   ³   ³       ³   ³   Ray.d.ts
+³   ³   ³       ³   ³   Sphere.d.ts
+³   ³   ³       ³   ³   Spherical.d.ts
+³   ³   ³       ³   ³   SphericalHarmonics3.d.ts
+³   ³   ³       ³   ³   Triangle.d.ts
+³   ³   ³       ³   ³   Vector2.d.ts
+³   ³   ³       ³   ³   Vector3.d.ts
+³   ³   ³       ³   ³   Vector4.d.ts
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÀÄÄÄinterpolants
+³   ³   ³       ³           CubicInterpolant.d.ts
+³   ³   ³       ³           DiscreteInterpolant.d.ts
+³   ³   ³       ³           LinearInterpolant.d.ts
+³   ³   ³       ³           QuaternionLinearInterpolant.d.ts
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄobjects
+³   ³   ³       ³       BatchedMesh.d.ts
+³   ³   ³       ³       Bone.d.ts
+³   ³   ³       ³       Group.d.ts
+³   ³   ³       ³       InstancedMesh.d.ts
+³   ³   ³       ³       Line.d.ts
+³   ³   ³       ³       LineLoop.d.ts
+³   ³   ³       ³       LineSegments.d.ts
+³   ³   ³       ³       LOD.d.ts
+³   ³   ³       ³       Mesh.d.ts
+³   ³   ³       ³       Points.d.ts
+³   ³   ³       ³       Skeleton.d.ts
+³   ³   ³       ³       SkinnedMesh.d.ts
+³   ³   ³       ³       Sprite.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄrenderers
+³   ³   ³       ³   ³   WebGL3DRenderTarget.d.ts
+³   ³   ³       ³   ³   WebGLArrayRenderTarget.d.ts
+³   ³   ³       ³   ³   WebGLCubeRenderTarget.d.ts
+³   ³   ³       ³   ³   WebGLRenderer.d.ts
+³   ³   ³       ³   ³   WebGLRenderTarget.d.ts
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÃÄÄÄshaders
+³   ³   ³       ³   ³       ShaderChunk.d.ts
+³   ³   ³       ³   ³       ShaderLib.d.ts
+³   ³   ³       ³   ³       UniformsLib.d.ts
+³   ³   ³       ³   ³       UniformsUtils.d.ts
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄwebgl
+³   ³   ³       ³   ³       WebGLAttributes.d.ts
+³   ³   ³       ³   ³       WebGLBindingStates.d.ts
+³   ³   ³       ³   ³       WebGLBufferRenderer.d.ts
+³   ³   ³       ³   ³       WebGLCapabilities.d.ts
+³   ³   ³       ³   ³       WebGLClipping.d.ts
+³   ³   ³       ³   ³       WebGLCubeMaps.d.ts
+³   ³   ³       ³   ³       WebGLCubeUVMaps.d.ts
+³   ³   ³       ³   ³       WebGLExtensions.d.ts
+³   ³   ³       ³   ³       WebGLGeometries.d.ts
+³   ³   ³       ³   ³       WebGLIndexedBufferRenderer.d.ts
+³   ³   ³       ³   ³       WebGLInfo.d.ts
+³   ³   ³       ³   ³       WebGLLights.d.ts
+³   ³   ³       ³   ³       WebGLObjects.d.ts
+³   ³   ³       ³   ³       WebGLProgram.d.ts
+³   ³   ³       ³   ³       WebGLPrograms.d.ts
+³   ³   ³       ³   ³       WebGLProperties.d.ts
+³   ³   ³       ³   ³       WebGLRenderLists.d.ts
+³   ³   ³       ³   ³       WebGLShader.d.ts
+³   ³   ³       ³   ³       WebGLShadowMap.d.ts
+³   ³   ³       ³   ³       WebGLState.d.ts
+³   ³   ³       ³   ³       WebGLTextures.d.ts
+³   ³   ³       ³   ³       WebGLUniforms.d.ts
+³   ³   ³       ³   ³       WebGLUniformsGroups.d.ts
+³   ³   ³       ³   ³       WebGLUtils.d.ts
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÀÄÄÄwebxr
+³   ³   ³       ³           WebXRController.d.ts
+³   ³   ³       ³           WebXRDepthSensing.d.ts
+³   ³   ³       ³           WebXRManager.d.ts
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄscenes
+³   ³   ³       ³       Fog.d.ts
+³   ³   ³       ³       FogExp2.d.ts
+³   ³   ³       ³       Scene.d.ts
+³   ³   ³       ³       
+³   ³   ³       ÀÄÄÄtextures
+³   ³   ³               CanvasTexture.d.ts
+³   ³   ³               CompressedArrayTexture.d.ts
+³   ³   ³               CompressedCubeTexture.d.ts
+³   ³   ³               CompressedTexture.d.ts
+³   ³   ³               CubeTexture.d.ts
+³   ³   ³               Data3DTexture.d.ts
+³   ³   ³               DataArrayTexture.d.ts
+³   ³   ³               DataTexture.d.ts
+³   ³   ³               DepthTexture.d.ts
+³   ³   ³               FramebufferTexture.d.ts
+³   ³   ³               Source.d.ts
+³   ³   ³               Texture.d.ts
+³   ³   ³               types.d.ts
+³   ³   ³               VideoTexture.d.ts
+³   ³   ³               
+³   ³   ÀÄÄÄwebxr
+³   ³           index.d.ts
+³   ³           LICENSE
+³   ³           package.json
+³   ³           README.md
+³   ³           
+³   ÃÄÄÄesbuild
+³   ³   ³   install.js
+³   ³   ³   LICENSE.md
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÃÄÄÄbin
+³   ³   ³       esbuild
+³   ³   ³       
+³   ³   ÀÄÄÄlib
+³   ³           main.d.ts
+³   ³           main.js
+³   ³           
+³   ÃÄÄÄfflate
+³   ³   ³   CHANGELOG.md
+³   ³   ³   LICENSE
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÃÄÄÄesm
+³   ³   ³       browser.d.ts
+³   ³   ³       browser.js
+³   ³   ³       index.d.mts
+³   ³   ³       index.mjs
+³   ³   ³       
+³   ³   ÃÄÄÄlib
+³   ³   ³       browser.cjs
+³   ³   ³       browser.d.cts
+³   ³   ³       index.cjs
+³   ³   ³       index.d.ts
+³   ³   ³       node-worker.cjs
+³   ³   ³       node.cjs
+³   ³   ³       node.d.cts
+³   ³   ³       worker.cjs
+³   ³   ³       
+³   ³   ÀÄÄÄumd
+³   ³           index.js
+³   ³           
+³   ÃÄÄÄmeshoptimizer
+³   ³       benchmark.js
+³   ³       index.js
+³   ³       index.module.d.ts
+³   ³       index.module.js
+³   ³       LICENSE.md
+³   ³       meshopt_decoder.js
+³   ³       meshopt_decoder.module.d.ts
+³   ³       meshopt_decoder.module.js
+³   ³       meshopt_decoder.test.js
+³   ³       meshopt_decoder_reference.js
+³   ³       meshopt_encoder.js
+³   ³       meshopt_encoder.module.d.ts
+³   ³       meshopt_encoder.module.js
+³   ³       meshopt_encoder.test.js
+³   ³       meshopt_simplifier.js
+³   ³       meshopt_simplifier.module.d.ts
+³   ³       meshopt_simplifier.module.js
+³   ³       meshopt_simplifier.test.js
+³   ³       package.json
+³   ³       README.md
+³   ³       
+³   ÃÄÄÄnanoid
+³   ³   ³   index.browser.cjs
+³   ³   ³   index.browser.js
+³   ³   ³   index.cjs
+³   ³   ³   index.d.cts
+³   ³   ³   index.d.ts
+³   ³   ³   index.js
+³   ³   ³   LICENSE
+³   ³   ³   nanoid.js
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÃÄÄÄ.claude
+³   ³   ³       settings.local.json
+³   ³   ³       
+³   ³   ÃÄÄÄasync
+³   ³   ³       index.browser.cjs
+³   ³   ³       index.browser.js
+³   ³   ³       index.cjs
+³   ³   ³       index.d.ts
+³   ³   ³       index.js
+³   ³   ³       index.native.js
+³   ³   ³       package.json
+³   ³   ³       
+³   ³   ÃÄÄÄbin
+³   ³   ³       nanoid.cjs
+³   ³   ³       
+³   ³   ÃÄÄÄnon-secure
+³   ³   ³       index.cjs
+³   ³   ³       index.d.ts
+³   ³   ³       index.js
+³   ³   ³       package.json
+³   ³   ³       
+³   ³   ÀÄÄÄurl-alphabet
+³   ³           index.cjs
+³   ³           index.js
+³   ³           package.json
+³   ³           
+³   ÃÄÄÄpicocolors
+³   ³       LICENSE
+³   ³       package.json
+³   ³       picocolors.browser.js
+³   ³       picocolors.d.ts
+³   ³       picocolors.js
+³   ³       README.md
+³   ³       types.d.ts
+³   ³       
+³   ÃÄÄÄpostcss
+³   ³   ³   LICENSE
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÀÄÄÄlib
+³   ³           at-rule.d.ts
+³   ³           at-rule.js
+³   ³           comment.d.ts
+³   ³           comment.js
+³   ³           container.d.ts
+³   ³           container.js
+³   ³           css-syntax-error.d.ts
+³   ³           css-syntax-error.js
+³   ³           declaration.d.ts
+³   ³           declaration.js
+³   ³           document.d.ts
+³   ³           document.js
+³   ³           fromJSON.d.ts
+³   ³           fromJSON.js
+³   ³           input.d.ts
+³   ³           input.js
+³   ³           lazy-result.d.ts
+³   ³           lazy-result.js
+³   ³           list.d.ts
+³   ³           list.js
+³   ³           map-generator.js
+³   ³           no-work-result.d.ts
+³   ³           no-work-result.js
+³   ³           node.d.ts
+³   ³           node.js
+³   ³           parse.d.ts
+³   ³           parse.js
+³   ³           parser.js
+³   ³           postcss.d.mts
+³   ³           postcss.d.ts
+³   ³           postcss.js
+³   ³           postcss.mjs
+³   ³           previous-map.d.ts
+³   ³           previous-map.js
+³   ³           processor.d.ts
+³   ³           processor.js
+³   ³           result.d.ts
+³   ³           result.js
+³   ³           root.d.ts
+³   ³           root.js
+³   ³           rule.d.ts
+³   ³           rule.js
+³   ³           stringifier.d.ts
+³   ³           stringifier.js
+³   ³           stringify.d.ts
+³   ³           stringify.js
+³   ³           symbols.js
+³   ³           terminal-highlight.js
+³   ³           tokenize.js
+³   ³           warn-once.js
+³   ³           warning.d.ts
+³   ³           warning.js
+³   ³           
+³   ÃÄÄÄrollup
+³   ³   ³   LICENSE.md
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÀÄÄÄdist
+³   ³       ³   getLogFilter.d.ts
+³   ³       ³   getLogFilter.js
+³   ³       ³   loadConfigFile.d.ts
+³   ³       ³   loadConfigFile.js
+³   ³       ³   native.js
+³   ³       ³   parseAst.d.ts
+³   ³       ³   parseAst.js
+³   ³       ³   rollup.d.ts
+³   ³       ³   rollup.js
+³   ³       ³   
+³   ³       ÃÄÄÄbin
+³   ³       ³       rollup
+³   ³       ³       
+³   ³       ÃÄÄÄes
+³   ³       ³   ³   getLogFilter.js
+³   ³       ³   ³   package.json
+³   ³       ³   ³   parseAst.js
+³   ³       ³   ³   rollup.js
+³   ³       ³   ³   
+³   ³       ³   ÀÄÄÄshared
+³   ³       ³           node-entry.js
+³   ³       ³           parseAst.js
+³   ³       ³           watch.js
+³   ³       ³           
+³   ³       ÀÄÄÄshared
+³   ³               fsevents-importer.js
+³   ³               index.js
+³   ³               loadConfigFile.js
+³   ³               parseAst.js
+³   ³               rollup.js
+³   ³               watch-cli.js
+³   ³               watch.js
+³   ³               
+³   ÃÄÄÄsource-map-js
+³   ³   ³   LICENSE
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   source-map.d.ts
+³   ³   ³   source-map.js
+³   ³   ³   
+³   ³   ÀÄÄÄlib
+³   ³           array-set.js
+³   ³           base64-vlq.js
+³   ³           base64.js
+³   ³           binary-search.js
+³   ³           mapping-list.js
+³   ³           quick-sort.js
+³   ³           source-map-consumer.d.ts
+³   ³           source-map-consumer.js
+³   ³           source-map-generator.d.ts
+³   ³           source-map-generator.js
+³   ³           source-node.d.ts
+³   ³           source-node.js
+³   ³           util.js
+³   ³           
+³   ÃÄÄÄthree
+³   ³   ³   LICENSE
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   
+³   ³   ÃÄÄÄbuild
+³   ³   ³       three.cjs
+³   ³   ³       three.module.js
+³   ³   ³       three.module.min.js
+³   ³   ³       
+³   ³   ÃÄÄÄexamples
+³   ³   ³   ÃÄÄÄfonts
+³   ³   ³   ³   ³   gentilis_bold.typeface.json
+³   ³   ³   ³   ³   gentilis_regular.typeface.json
+³   ³   ³   ³   ³   helvetiker_bold.typeface.json
+³   ³   ³   ³   ³   helvetiker_regular.typeface.json
+³   ³   ³   ³   ³   LICENSE
+³   ³   ³   ³   ³   optimer_bold.typeface.json
+³   ³   ³   ³   ³   optimer_regular.typeface.json
+³   ³   ³   ³   ³   README.md
+³   ³   ³   ³   ³   
+³   ³   ³   ³   ÃÄÄÄdroid
+³   ³   ³   ³   ³       droid_sans_bold.typeface.json
+³   ³   ³   ³   ³       droid_sans_mono_regular.typeface.json
+³   ³   ³   ³   ³       droid_sans_regular.typeface.json
+³   ³   ³   ³   ³       droid_serif_bold.typeface.json
+³   ³   ³   ³   ³       droid_serif_regular.typeface.json
+³   ³   ³   ³   ³       NOTICE
+³   ³   ³   ³   ³       README.txt
+³   ³   ³   ³   ³       
+³   ³   ³   ³   ÀÄÄÄttf
+³   ³   ³   ³           kenpixel.ttf
+³   ³   ³   ³           README.md
+³   ³   ³   ³           
+³   ³   ³   ÀÄÄÄjsm
+³   ³   ³       ³   Addons.js
+³   ³   ³       ³   
+³   ³   ³       ÃÄÄÄanimation
+³   ³   ³       ³       AnimationClipCreator.js
+³   ³   ³       ³       CCDIKSolver.js
+³   ³   ³       ³       MMDAnimationHelper.js
+³   ³   ³       ³       MMDPhysics.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcameras
+³   ³   ³       ³       CinematicCamera.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcapabilities
+³   ³   ³       ³       WebGL.js
+³   ³   ³       ³       WebGPU.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcontrols
+³   ³   ³       ³       ArcballControls.js
+³   ³   ³       ³       DragControls.js
+³   ³   ³       ³       FirstPersonControls.js
+³   ³   ³       ³       FlyControls.js
+³   ³   ³       ³       MapControls.js
+³   ³   ³       ³       OrbitControls.js
+³   ³   ³       ³       PointerLockControls.js
+³   ³   ³       ³       TrackballControls.js
+³   ³   ³       ³       TransformControls.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcsm
+³   ³   ³       ³       CSM.js
+³   ³   ³       ³       CSMFrustum.js
+³   ³   ³       ³       CSMHelper.js
+³   ³   ³       ³       CSMShader.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄcurves
+³   ³   ³       ³       CurveExtras.js
+³   ³   ³       ³       NURBSCurve.js
+³   ³   ³       ³       NURBSSurface.js
+³   ³   ³       ³       NURBSUtils.js
+³   ³   ³       ³       NURBSVolume.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄeffects
+³   ³   ³       ³       AnaglyphEffect.js
+³   ³   ³       ³       AsciiEffect.js
+³   ³   ³       ³       OutlineEffect.js
+³   ³   ³       ³       ParallaxBarrierEffect.js
+³   ³   ³       ³       PeppersGhostEffect.js
+³   ³   ³       ³       StereoEffect.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄenvironments
+³   ³   ³       ³       DebugEnvironment.js
+³   ³   ³       ³       RoomEnvironment.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄexporters
+³   ³   ³       ³       DRACOExporter.js
+³   ³   ³       ³       EXRExporter.js
+³   ³   ³       ³       GLTFExporter.js
+³   ³   ³       ³       KTX2Exporter.js
+³   ³   ³       ³       MMDExporter.js
+³   ³   ³       ³       OBJExporter.js
+³   ³   ³       ³       PLYExporter.js
+³   ³   ³       ³       STLExporter.js
+³   ³   ³       ³       USDZExporter.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄgeometries
+³   ³   ³       ³       BoxLineGeometry.js
+³   ³   ³       ³       ConvexGeometry.js
+³   ³   ³       ³       DecalGeometry.js
+³   ³   ³       ³       InstancedPointsGeometry.js
+³   ³   ³       ³       ParametricGeometries.js
+³   ³   ³       ³       ParametricGeometry.js
+³   ³   ³       ³       RoundedBoxGeometry.js
+³   ³   ³       ³       SDFGeometryGenerator.js
+³   ³   ³       ³       TeapotGeometry.js
+³   ³   ³       ³       TextGeometry.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄhelpers
+³   ³   ³       ³       LightProbeHelper.js
+³   ³   ³       ³       OctreeHelper.js
+³   ³   ³       ³       PositionalAudioHelper.js
+³   ³   ³       ³       RectAreaLightHelper.js
+³   ³   ³       ³       TextureHelper.js
+³   ³   ³       ³       VertexNormalsHelper.js
+³   ³   ³       ³       VertexTangentsHelper.js
+³   ³   ³       ³       ViewHelper.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄinteractive
+³   ³   ³       ³       HTMLMesh.js
+³   ³   ³       ³       InteractiveGroup.js
+³   ³   ³       ³       SelectionBox.js
+³   ³   ³       ³       SelectionHelper.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄlibs
+³   ³   ³       ³   ³   ammo.wasm.js
+³   ³   ³       ³   ³   ammo.wasm.wasm
+³   ³   ³       ³   ³   chevrotain.module.min.js
+³   ³   ³       ³   ³   ecsy.module.js
+³   ³   ³       ³   ³   fflate.module.js
+³   ³   ³       ³   ³   ktx-parse.module.js
+³   ³   ³       ³   ³   lil-gui.module.min.js
+³   ³   ³       ³   ³   lottie_canvas.module.js
+³   ³   ³       ³   ³   meshopt_decoder.module.js
+³   ³   ³       ³   ³   mikktspace.module.js
+³   ³   ³       ³   ³   mmdparser.module.js
+³   ³   ³       ³   ³   motion-controllers.module.js
+³   ³   ³       ³   ³   opentype.module.js
+³   ³   ³       ³   ³   potpack.module.js
+³   ³   ³       ³   ³   stats.module.js
+³   ³   ³       ³   ³   surfaceNet.js
+³   ³   ³       ³   ³   tween.module.js
+³   ³   ³       ³   ³   utif.module.js
+³   ³   ³       ³   ³   zstddec.module.js
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÃÄÄÄbasis
+³   ³   ³       ³   ³       basis_transcoder.js
+³   ³   ³       ³   ³       basis_transcoder.wasm
+³   ³   ³       ³   ³       README.md
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄdraco
+³   ³   ³       ³   ³   ³   draco_decoder.js
+³   ³   ³       ³   ³   ³   draco_decoder.wasm
+³   ³   ³       ³   ³   ³   draco_encoder.js
+³   ³   ³       ³   ³   ³   draco_wasm_wrapper.js
+³   ³   ³       ³   ³   ³   README.md
+³   ³   ³       ³   ³   ³   
+³   ³   ³       ³   ³   ÀÄÄÄgltf
+³   ³   ³       ³   ³           draco_decoder.js
+³   ³   ³       ³   ³           draco_decoder.wasm
+³   ³   ³       ³   ³           draco_encoder.js
+³   ³   ³       ³   ³           draco_wasm_wrapper.js
+³   ³   ³       ³   ³           
+³   ³   ³       ³   ÀÄÄÄrhino3dm
+³   ³   ³       ³           rhino3dm.js
+³   ³   ³       ³           rhino3dm.module.js
+³   ³   ³       ³           rhino3dm.wasm
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄlights
+³   ³   ³       ³       IESSpotLight.js
+³   ³   ³       ³       LightProbeGenerator.js
+³   ³   ³       ³       RectAreaLightUniformsLib.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄlines
+³   ³   ³       ³       Line2.js
+³   ³   ³       ³       LineGeometry.js
+³   ³   ³       ³       LineMaterial.js
+³   ³   ³       ³       LineSegments2.js
+³   ³   ³       ³       LineSegmentsGeometry.js
+³   ³   ³       ³       Wireframe.js
+³   ³   ³       ³       WireframeGeometry2.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄloaders
+³   ³   ³       ³   ³   3DMLoader.js
+³   ³   ³       ³   ³   3MFLoader.js
+³   ³   ³       ³   ³   AMFLoader.js
+³   ³   ³       ³   ³   BVHLoader.js
+³   ³   ³       ³   ³   ColladaLoader.js
+³   ³   ³       ³   ³   DDSLoader.js
+³   ³   ³       ³   ³   DRACOLoader.js
+³   ³   ³       ³   ³   EXRLoader.js
+³   ³   ³       ³   ³   FBXLoader.js
+³   ³   ³       ³   ³   FontLoader.js
+³   ³   ³       ³   ³   GCodeLoader.js
+³   ³   ³       ³   ³   GLTFLoader.js
+³   ³   ³       ³   ³   HDRCubeTextureLoader.js
+³   ³   ³       ³   ³   IESLoader.js
+³   ³   ³       ³   ³   KMZLoader.js
+³   ³   ³       ³   ³   KTX2Loader.js
+³   ³   ³       ³   ³   KTXLoader.js
+³   ³   ³       ³   ³   LDrawLoader.js
+³   ³   ³       ³   ³   LogLuvLoader.js
+³   ³   ³       ³   ³   LottieLoader.js
+³   ³   ³       ³   ³   LUT3dlLoader.js
+³   ³   ³       ³   ³   LUTCubeLoader.js
+³   ³   ³       ³   ³   LUTImageLoader.js
+³   ³   ³       ³   ³   LWOLoader.js
+³   ³   ³       ³   ³   MaterialXLoader.js
+³   ³   ³       ³   ³   MD2Loader.js
+³   ³   ³       ³   ³   MDDLoader.js
+³   ³   ³       ³   ³   MMDLoader.js
+³   ³   ³       ³   ³   MTLLoader.js
+³   ³   ³       ³   ³   NRRDLoader.js
+³   ³   ³       ³   ³   OBJLoader.js
+³   ³   ³       ³   ³   PCDLoader.js
+³   ³   ³       ³   ³   PDBLoader.js
+³   ³   ³       ³   ³   PLYLoader.js
+³   ³   ³       ³   ³   PVRLoader.js
+³   ³   ³       ³   ³   RGBELoader.js
+³   ³   ³       ³   ³   RGBMLoader.js
+³   ³   ³       ³   ³   STLLoader.js
+³   ³   ³       ³   ³   SVGLoader.js
+³   ³   ³       ³   ³   TDSLoader.js
+³   ³   ³       ³   ³   TGALoader.js
+³   ³   ³       ³   ³   TIFFLoader.js
+³   ³   ³       ³   ³   TiltLoader.js
+³   ³   ³       ³   ³   TTFLoader.js
+³   ³   ³       ³   ³   USDZLoader.js
+³   ³   ³       ³   ³   VOXLoader.js
+³   ³   ³       ³   ³   VRMLLoader.js
+³   ³   ³       ³   ³   VTKLoader.js
+³   ³   ³       ³   ³   XYZLoader.js
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÀÄÄÄlwo
+³   ³   ³       ³           IFFParser.js
+³   ³   ³       ³           LWO2Parser.js
+³   ³   ³       ³           LWO3Parser.js
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄmaterials
+³   ³   ³       ³       MeshGouraudMaterial.js
+³   ³   ³       ³       MeshPostProcessingMaterial.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄmath
+³   ³   ³       ³       Capsule.js
+³   ³   ³       ³       ColorConverter.js
+³   ³   ³       ³       ConvexHull.js
+³   ³   ³       ³       ImprovedNoise.js
+³   ³   ³       ³       Lut.js
+³   ³   ³       ³       MeshSurfaceSampler.js
+³   ³   ³       ³       OBB.js
+³   ³   ³       ³       Octree.js
+³   ³   ³       ³       SimplexNoise.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄmisc
+³   ³   ³       ³       ConvexObjectBreaker.js
+³   ³   ³       ³       GPUComputationRenderer.js
+³   ³   ³       ³       Gyroscope.js
+³   ³   ³       ³       MD2Character.js
+³   ³   ³       ³       MD2CharacterComplex.js
+³   ³   ³       ³       MorphAnimMesh.js
+³   ³   ³       ³       MorphBlendMesh.js
+³   ³   ³       ³       ProgressiveLightMap.js
+³   ³   ³       ³       RollerCoaster.js
+³   ³   ³       ³       Timer.js
+³   ³   ³       ³       TubePainter.js
+³   ³   ³       ³       Volume.js
+³   ³   ³       ³       VolumeSlice.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄmodifiers
+³   ³   ³       ³       CurveModifier.js
+³   ³   ³       ³       EdgeSplitModifier.js
+³   ³   ³       ³       SimplifyModifier.js
+³   ³   ³       ³       TessellateModifier.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄnodes
+³   ³   ³       ³   ³   Nodes.js
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÃÄÄÄaccessors
+³   ³   ³       ³   ³       AccessorsUtils.js
+³   ³   ³       ³   ³       BatchNode.js
+³   ³   ³       ³   ³       BitangentNode.js
+³   ³   ³       ³   ³       BufferAttributeNode.js
+³   ³   ³       ³   ³       BufferNode.js
+³   ³   ³       ³   ³       CameraNode.js
+³   ³   ³       ³   ³       ClippingNode.js
+³   ³   ³       ³   ³       CubeTextureNode.js
+³   ³   ³       ³   ³       InstancedPointsMaterialNode.js
+³   ³   ³       ³   ³       InstanceNode.js
+³   ³   ³       ³   ³       MaterialNode.js
+³   ³   ³       ³   ³       MaterialReferenceNode.js
+³   ³   ³       ³   ³       ModelNode.js
+³   ³   ³       ³   ³       ModelViewProjectionNode.js
+³   ³   ³       ³   ³       MorphNode.js
+³   ³   ³       ³   ³       NormalNode.js
+³   ³   ³       ³   ³       Object3DNode.js
+³   ³   ³       ³   ³       PointUVNode.js
+³   ³   ³       ³   ³       PositionNode.js
+³   ³   ³       ³   ³       ReferenceNode.js
+³   ³   ³       ³   ³       ReflectVectorNode.js
+³   ³   ³       ³   ³       RendererReferenceNode.js
+³   ³   ³       ³   ³       SceneNode.js
+³   ³   ³       ³   ³       SkinningNode.js
+³   ³   ³       ³   ³       StorageBufferNode.js
+³   ³   ³       ³   ³       TangentNode.js
+³   ³   ³       ³   ³       TextureBicubicNode.js
+³   ³   ³       ³   ³       TextureNode.js
+³   ³   ³       ³   ³       TextureSizeNode.js
+³   ³   ³       ³   ³       TextureStoreNode.js
+³   ³   ³       ³   ³       UniformsNode.js
+³   ³   ³       ³   ³       UserDataNode.js
+³   ³   ³       ³   ³       UVNode.js
+³   ³   ³       ³   ³       VertexColorNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄcode
+³   ³   ³       ³   ³       CodeNode.js
+³   ³   ³       ³   ³       ExpressionNode.js
+³   ³   ³       ³   ³       FunctionCallNode.js
+³   ³   ³       ³   ³       FunctionNode.js
+³   ³   ³       ³   ³       ScriptableNode.js
+³   ³   ³       ³   ³       ScriptableValueNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄcore
+³   ³   ³       ³   ³       AssignNode.js
+³   ³   ³       ³   ³       AttributeNode.js
+³   ³   ³       ³   ³       BypassNode.js
+³   ³   ³       ³   ³       CacheNode.js
+³   ³   ³       ³   ³       constants.js
+³   ³   ³       ³   ³       ConstNode.js
+³   ³   ³       ³   ³       ContextNode.js
+³   ³   ³       ³   ³       IndexNode.js
+³   ³   ³       ³   ³       InputNode.js
+³   ³   ³       ³   ³       LightingModel.js
+³   ³   ³       ³   ³       Node.js
+³   ³   ³       ³   ³       NodeAttribute.js
+³   ³   ³       ³   ³       NodeBuilder.js
+³   ³   ³       ³   ³       NodeCache.js
+³   ³   ³       ³   ³       NodeCode.js
+³   ³   ³       ³   ³       NodeFrame.js
+³   ³   ³       ³   ³       NodeFunction.js
+³   ³   ³       ³   ³       NodeFunctionInput.js
+³   ³   ³       ³   ³       NodeKeywords.js
+³   ³   ³       ³   ³       NodeParser.js
+³   ³   ³       ³   ³       NodeUniform.js
+³   ³   ³       ³   ³       NodeUtils.js
+³   ³   ³       ³   ³       NodeVar.js
+³   ³   ³       ³   ³       NodeVarying.js
+³   ³   ³       ³   ³       OutputStructNode.js
+³   ³   ³       ³   ³       ParameterNode.js
+³   ³   ³       ³   ³       PropertyNode.js
+³   ³   ³       ³   ³       StackNode.js
+³   ³   ³       ³   ³       StructTypeNode.js
+³   ³   ³       ³   ³       TempNode.js
+³   ³   ³       ³   ³       UniformGroup.js
+³   ³   ³       ³   ³       UniformGroupNode.js
+³   ³   ³       ³   ³       UniformNode.js
+³   ³   ³       ³   ³       VarNode.js
+³   ³   ³       ³   ³       VaryingNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄdisplay
+³   ³   ³       ³   ³       AfterImageNode.js
+³   ³   ³       ³   ³       AnamorphicNode.js
+³   ³   ³       ³   ³       BlendModeNode.js
+³   ³   ³       ³   ³       BumpMapNode.js
+³   ³   ³       ³   ³       ColorAdjustmentNode.js
+³   ³   ³       ³   ³       ColorSpaceNode.js
+³   ³   ³       ³   ³       FrontFacingNode.js
+³   ³   ³       ³   ³       GaussianBlurNode.js
+³   ³   ³       ³   ³       NormalMapNode.js
+³   ³   ³       ³   ³       PassNode.js
+³   ³   ³       ³   ³       PosterizeNode.js
+³   ³   ³       ³   ³       ToneMappingNode.js
+³   ³   ³       ³   ³       ViewportDepthNode.js
+³   ³   ³       ³   ³       ViewportDepthTextureNode.js
+³   ³   ³       ³   ³       ViewportNode.js
+³   ³   ³       ³   ³       ViewportSharedTextureNode.js
+³   ³   ³       ³   ³       ViewportTextureNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄfog
+³   ³   ³       ³   ³       FogExp2Node.js
+³   ³   ³       ³   ³       FogNode.js
+³   ³   ³       ³   ³       FogRangeNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄfunctions
+³   ³   ³       ³   ³   ³   PhongLightingModel.js
+³   ³   ³       ³   ³   ³   PhysicalLightingModel.js
+³   ³   ³       ³   ³   ³   ShadowMaskModel.js
+³   ³   ³       ³   ³   ³   
+³   ³   ³       ³   ³   ÃÄÄÄBSDF
+³   ³   ³       ³   ³   ³       BRDF_GGX.js
+³   ³   ³       ³   ³   ³       BRDF_Lambert.js
+³   ³   ³       ³   ³   ³       BRDF_Sheen.js
+³   ³   ³       ³   ³   ³       DFGApprox.js
+³   ³   ³       ³   ³   ³       D_GGX.js
+³   ³   ³       ³   ³   ³       D_GGX_Anisotropic.js
+³   ³   ³       ³   ³   ³       EnvironmentBRDF.js
+³   ³   ³       ³   ³   ³       F_Schlick.js
+³   ³   ³       ³   ³   ³       Schlick_to_F0.js
+³   ³   ³       ³   ³   ³       V_GGX_SmithCorrelated.js
+³   ³   ³       ³   ³   ³       V_GGX_SmithCorrelated_Anisotropic.js
+³   ³   ³       ³   ³   ³       
+³   ³   ³       ³   ³   ÀÄÄÄmaterial
+³   ³   ³       ³   ³           getGeometryRoughness.js
+³   ³   ³       ³   ³           getRoughness.js
+³   ³   ³       ³   ³           
+³   ³   ³       ³   ÃÄÄÄgeometry
+³   ³   ³       ³   ³       RangeNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄgpgpu
+³   ³   ³       ³   ³       ComputeNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄlighting
+³   ³   ³       ³   ³       AmbientLightNode.js
+³   ³   ³       ³   ³       AnalyticLightNode.js
+³   ³   ³       ³   ³       AONode.js
+³   ³   ³       ³   ³       DirectionalLightNode.js
+³   ³   ³       ³   ³       EnvironmentNode.js
+³   ³   ³       ³   ³       HemisphereLightNode.js
+³   ³   ³       ³   ³       IESSpotLightNode.js
+³   ³   ³       ³   ³       IrradianceNode.js
+³   ³   ³       ³   ³       LightingContextNode.js
+³   ³   ³       ³   ³       LightingNode.js
+³   ³   ³       ³   ³       LightNode.js
+³   ³   ³       ³   ³       LightsNode.js
+³   ³   ³       ³   ³       LightUtils.js
+³   ³   ³       ³   ³       PointLightNode.js
+³   ³   ³       ³   ³       SpotLightNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄloaders
+³   ³   ³       ³   ³       NodeLoader.js
+³   ³   ³       ³   ³       NodeMaterialLoader.js
+³   ³   ³       ³   ³       NodeObjectLoader.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄmaterials
+³   ³   ³       ³   ³       InstancedPointsNodeMaterial.js
+³   ³   ³       ³   ³       Line2NodeMaterial.js
+³   ³   ³       ³   ³       LineBasicNodeMaterial.js
+³   ³   ³       ³   ³       LineDashedNodeMaterial.js
+³   ³   ³       ³   ³       Materials.js
+³   ³   ³       ³   ³       MeshBasicNodeMaterial.js
+³   ³   ³       ³   ³       MeshLambertNodeMaterial.js
+³   ³   ³       ³   ³       MeshNormalNodeMaterial.js
+³   ³   ³       ³   ³       MeshPhongNodeMaterial.js
+³   ³   ³       ³   ³       MeshPhysicalNodeMaterial.js
+³   ³   ³       ³   ³       MeshSSSNodeMaterial.js
+³   ³   ³       ³   ³       MeshStandardNodeMaterial.js
+³   ³   ³       ³   ³       NodeMaterial.js
+³   ³   ³       ³   ³       PointsNodeMaterial.js
+³   ³   ³       ³   ³       ShadowNodeMaterial.js
+³   ³   ³       ³   ³       SpriteNodeMaterial.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄmaterialx
+³   ³   ³       ³   ³   ³   DISCLAIMER.md
+³   ³   ³       ³   ³   ³   MaterialXNodes.js
+³   ³   ³       ³   ³   ³   
+³   ³   ³       ³   ³   ÀÄÄÄlib
+³   ³   ³       ³   ³           mx_hsv.js
+³   ³   ³       ³   ³           mx_noise.js
+³   ³   ³       ³   ³           mx_transform_color.js
+³   ³   ³       ³   ³           
+³   ³   ³       ³   ÃÄÄÄmath
+³   ³   ³       ³   ³       CondNode.js
+³   ³   ³       ³   ³       HashNode.js
+³   ³   ³       ³   ³       MathNode.js
+³   ³   ³       ³   ³       MathUtils.js
+³   ³   ³       ³   ³       OperatorNode.js
+³   ³   ³       ³   ³       TriNoise3D.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄparsers
+³   ³   ³       ³   ³       GLSLNodeFunction.js
+³   ³   ³       ³   ³       GLSLNodeParser.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄpmrem
+³   ³   ³       ³   ³       PMREMNode.js
+³   ³   ³       ³   ³       PMREMUtils.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄprocedural
+³   ³   ³       ³   ³       CheckerNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÃÄÄÄshadernode
+³   ³   ³       ³   ³       ShaderNode.js
+³   ³   ³       ³   ³       
+³   ³   ³       ³   ÀÄÄÄutils
+³   ³   ³       ³           ArrayElementNode.js
+³   ³   ³       ³           ConvertNode.js
+³   ³   ³       ³           DiscardNode.js
+³   ³   ³       ³           EquirectUVNode.js
+³   ³   ³       ³           FunctionOverloadingNode.js
+³   ³   ³       ³           JoinNode.js
+³   ³   ³       ³           LoopNode.js
+³   ³   ³       ³           MatcapUVNode.js
+³   ³   ³       ³           MaxMipLevelNode.js
+³   ³   ³       ³           OscNode.js
+³   ³   ³       ³           PackingNode.js
+³   ³   ³       ³           ReflectorNode.js
+³   ³   ³       ³           RemapNode.js
+³   ³   ³       ³           RotateNode.js
+³   ³   ³       ³           RotateUVNode.js
+³   ³   ³       ³           SetNode.js
+³   ³   ³       ³           SplitNode.js
+³   ³   ³       ³           SpriteSheetUVNode.js
+³   ³   ³       ³           StorageArrayElementNode.js
+³   ³   ³       ³           TimerNode.js
+³   ³   ³       ³           TriplanarTexturesNode.js
+³   ³   ³       ³           
+³   ³   ³       ÃÄÄÄobjects
+³   ³   ³       ³       GroundedSkybox.js
+³   ³   ³       ³       InstancedPoints.js
+³   ³   ³       ³       Lensflare.js
+³   ³   ³       ³       MarchingCubes.js
+³   ³   ³       ³       QuadMesh.js
+³   ³   ³       ³       Reflector.js
+³   ³   ³       ³       ReflectorForSSRPass.js
+³   ³   ³       ³       Refractor.js
+³   ³   ³       ³       ShadowMesh.js
+³   ³   ³       ³       Sky.js
+³   ³   ³       ³       Water.js
+³   ³   ³       ³       Water2.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄoffscreen
+³   ³   ³       ³       jank.js
+³   ³   ³       ³       offscreen.js
+³   ³   ³       ³       scene.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄphysics
+³   ³   ³       ³       AmmoPhysics.js
+³   ³   ³       ³       JoltPhysics.js
+³   ³   ³       ³       RapierPhysics.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄpostprocessing
+³   ³   ³       ³       AfterimagePass.js
+³   ³   ³       ³       BloomPass.js
+³   ³   ³       ³       BokehPass.js
+³   ³   ³       ³       ClearPass.js
+³   ³   ³       ³       CubeTexturePass.js
+³   ³   ³       ³       DotScreenPass.js
+³   ³   ³       ³       EffectComposer.js
+³   ³   ³       ³       FilmPass.js
+³   ³   ³       ³       GlitchPass.js
+³   ³   ³       ³       GTAOPass.js
+³   ³   ³       ³       HalftonePass.js
+³   ³   ³       ³       LUTPass.js
+³   ³   ³       ³       MaskPass.js
+³   ³   ³       ³       OutlinePass.js
+³   ³   ³       ³       OutputPass.js
+³   ³   ³       ³       Pass.js
+³   ³   ³       ³       RenderPass.js
+³   ³   ³       ³       RenderPixelatedPass.js
+³   ³   ³       ³       RenderTransitionPass.js
+³   ³   ³       ³       SAOPass.js
+³   ³   ³       ³       SavePass.js
+³   ³   ³       ³       ShaderPass.js
+³   ³   ³       ³       SMAAPass.js
+³   ³   ³       ³       SSAARenderPass.js
+³   ³   ³       ³       SSAOPass.js
+³   ³   ³       ³       SSRPass.js
+³   ³   ³       ³       TAARenderPass.js
+³   ³   ³       ³       TexturePass.js
+³   ³   ³       ³       UnrealBloomPass.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄrenderers
+³   ³   ³       ³   ³   CSS2DRenderer.js
+³   ³   ³       ³   ³   CSS3DRenderer.js
+³   ³   ³       ³   ³   Projector.js
+³   ³   ³       ³   ³   SVGRenderer.js
+³   ³   ³       ³   ³   
+³   ³   ³       ³   ÃÄÄÄcommon
+³   ³   ³       ³   ³   ³   Animation.js
+³   ³   ³       ³   ³   ³   Attributes.js
+³   ³   ³       ³   ³   ³   Backend.js
+³   ³   ³       ³   ³   ³   Background.js
+³   ³   ³       ³   ³   ³   Binding.js
+³   ³   ³       ³   ³   ³   Bindings.js
+³   ³   ³       ³   ³   ³   Buffer.js
+³   ³   ³       ³   ³   ³   BufferUtils.js
+³   ³   ³       ³   ³   ³   ChainMap.js
+³   ³   ³       ³   ³   ³   ClippingContext.js
+³   ³   ³       ³   ³   ³   Color4.js
+³   ³   ³       ³   ³   ³   ComputePipeline.js
+³   ³   ³       ³   ³   ³   Constants.js
+³   ³   ³       ³   ³   ³   CubeRenderTarget.js
+³   ³   ³       ³   ³   ³   DataMap.js
+³   ³   ³       ³   ³   ³   Geometries.js
+³   ³   ³       ³   ³   ³   Info.js
+³   ³   ³       ³   ³   ³   Pipeline.js
+³   ³   ³       ³   ³   ³   Pipelines.js
+³   ³   ³       ³   ³   ³   PostProcessing.js
+³   ³   ³       ³   ³   ³   ProgrammableStage.js
+³   ³   ³       ³   ³   ³   RenderContext.js
+³   ³   ³       ³   ³   ³   RenderContexts.js
+³   ³   ³       ³   ³   ³   Renderer.js
+³   ³   ³       ³   ³   ³   RenderList.js
+³   ³   ³       ³   ³   ³   RenderLists.js
+³   ³   ³       ³   ³   ³   RenderObject.js
+³   ³   ³       ³   ³   ³   RenderObjects.js
+³   ³   ³       ³   ³   ³   RenderPipeline.js
+³   ³   ³       ³   ³   ³   SampledTexture.js
+³   ³   ³       ³   ³   ³   Sampler.js
+³   ³   ³       ³   ³   ³   StorageBuffer.js
+³   ³   ³       ³   ³   ³   StorageBufferAttribute.js
+³   ³   ³       ³   ³   ³   StorageInstancedBufferAttribute.js
+³   ³   ³       ³   ³   ³   StorageTexture.js
+³   ³   ³       ³   ³   ³   Textures.js
+³   ³   ³       ³   ³   ³   Uniform.js
+³   ³   ³       ³   ³   ³   UniformBuffer.js
+³   ³   ³       ³   ³   ³   UniformsGroup.js
+³   ³   ³       ³   ³   ³   
+³   ³   ³       ³   ³   ÃÄÄÄextras
+³   ³   ³       ³   ³   ³       PMREMGenerator.js
+³   ³   ³       ³   ³   ³       
+³   ³   ³       ³   ³   ÀÄÄÄnodes
+³   ³   ³       ³   ³           NodeBuilderState.js
+³   ³   ³       ³   ³           Nodes.js
+³   ³   ³       ³   ³           NodeSampledTexture.js
+³   ³   ³       ³   ³           NodeSampler.js
+³   ³   ³       ³   ³           NodeStorageBuffer.js
+³   ³   ³       ³   ³           NodeUniform.js
+³   ³   ³       ³   ³           NodeUniformBuffer.js
+³   ³   ³       ³   ³           NodeUniformsGroup.js
+³   ³   ³       ³   ³           
+³   ³   ³       ³   ÃÄÄÄwebgl
+³   ³   ³       ³   ³   ³   WebGLBackend.js
+³   ³   ³       ³   ³   ³   WebGLBufferRenderer.js
+³   ³   ³       ³   ³   ³   
+³   ³   ³       ³   ³   ÃÄÄÄnodes
+³   ³   ³       ³   ³   ³       GLSLNodeBuilder.js
+³   ³   ³       ³   ³   ³       
+³   ³   ³       ³   ³   ÀÄÄÄutils
+³   ³   ³       ³   ³           WebGLAttributeUtils.js
+³   ³   ³       ³   ³           WebGLCapabilities.js
+³   ³   ³       ³   ³           WebGLConstants.js
+³   ³   ³       ³   ³           WebGLExtensions.js
+³   ³   ³       ³   ³           WebGLState.js
+³   ³   ³       ³   ³           WebGLTextureUtils.js
+³   ³   ³       ³   ³           WebGLUtils.js
+³   ³   ³       ³   ³           
+³   ³   ³       ³   ÀÄÄÄwebgpu
+³   ³   ³       ³       ³   WebGPUBackend.js
+³   ³   ³       ³       ³   WebGPURenderer.js
+³   ³   ³       ³       ³   
+³   ³   ³       ³       ÃÄÄÄnodes
+³   ³   ³       ³       ³       WGSLNodeBuilder.js
+³   ³   ³       ³       ³       WGSLNodeFunction.js
+³   ³   ³       ³       ³       WGSLNodeParser.js
+³   ³   ³       ³       ³       
+³   ³   ³       ³       ÀÄÄÄutils
+³   ³   ³       ³               WebGPUAttributeUtils.js
+³   ³   ³       ³               WebGPUBindingUtils.js
+³   ³   ³       ³               WebGPUConstants.js
+³   ³   ³       ³               WebGPUPipelineUtils.js
+³   ³   ³       ³               WebGPUTexturePassUtils.js
+³   ³   ³       ³               WebGPUTextureUtils.js
+³   ³   ³       ³               WebGPUUtils.js
+³   ³   ³       ³               
+³   ³   ³       ÃÄÄÄshaders
+³   ³   ³       ³       ACESFilmicToneMappingShader.js
+³   ³   ³       ³       AfterimageShader.js
+³   ³   ³       ³       BasicShader.js
+³   ³   ³       ³       BleachBypassShader.js
+³   ³   ³       ³       BlendShader.js
+³   ³   ³       ³       BokehShader.js
+³   ³   ³       ³       BokehShader2.js
+³   ³   ³       ³       BrightnessContrastShader.js
+³   ³   ³       ³       ColorCorrectionShader.js
+³   ³   ³       ³       ColorifyShader.js
+³   ³   ³       ³       ConvolutionShader.js
+³   ³   ³       ³       CopyShader.js
+³   ³   ³       ³       DepthLimitedBlurShader.js
+³   ³   ³       ³       DigitalGlitch.js
+³   ³   ³       ³       DOFMipMapShader.js
+³   ³   ³       ³       DotScreenShader.js
+³   ³   ³       ³       ExposureShader.js
+³   ³   ³       ³       FilmShader.js
+³   ³   ³       ³       FocusShader.js
+³   ³   ³       ³       FreiChenShader.js
+³   ³   ³       ³       FXAAShader.js
+³   ³   ³       ³       GammaCorrectionShader.js
+³   ³   ³       ³       GodRaysShader.js
+³   ³   ³       ³       GTAOShader.js
+³   ³   ³       ³       HalftoneShader.js
+³   ³   ³       ³       HorizontalBlurShader.js
+³   ³   ³       ³       HorizontalTiltShiftShader.js
+³   ³   ³       ³       HueSaturationShader.js
+³   ³   ³       ³       KaleidoShader.js
+³   ³   ³       ³       LuminosityHighPassShader.js
+³   ³   ³       ³       LuminosityShader.js
+³   ³   ³       ³       MirrorShader.js
+³   ³   ³       ³       MMDToonShader.js
+³   ³   ³       ³       NormalMapShader.js
+³   ³   ³       ³       OutputShader.js
+³   ³   ³       ³       PoissonDenoiseShader.js
+³   ³   ³       ³       RGBShiftShader.js
+³   ³   ³       ³       SAOShader.js
+³   ³   ³       ³       SepiaShader.js
+³   ³   ³       ³       SMAAShader.js
+³   ³   ³       ³       SobelOperatorShader.js
+³   ³   ³       ³       SSAOShader.js
+³   ³   ³       ³       SSRShader.js
+³   ³   ³       ³       SubsurfaceScatteringShader.js
+³   ³   ³       ³       TechnicolorShader.js
+³   ³   ³       ³       ToonShader.js
+³   ³   ³       ³       TriangleBlurShader.js
+³   ³   ³       ³       UnpackDepthRGBAShader.js
+³   ³   ³       ³       VelocityShader.js
+³   ³   ³       ³       VerticalBlurShader.js
+³   ³   ³       ³       VerticalTiltShiftShader.js
+³   ³   ³       ³       VignetteShader.js
+³   ³   ³       ³       VolumeShader.js
+³   ³   ³       ³       WaterRefractionShader.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄtextures
+³   ³   ³       ³       FlakesTexture.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄtranspiler
+³   ³   ³       ³       AST.js
+³   ³   ³       ³       GLSLDecoder.js
+³   ³   ³       ³       ShaderToyDecoder.js
+³   ³   ³       ³       Transpiler.js
+³   ³   ³       ³       TSLEncoder.js
+³   ³   ³       ³       
+³   ³   ³       ÃÄÄÄutils
+³   ³   ³       ³       BufferGeometryUtils.js
+³   ³   ³       ³       CameraUtils.js
+³   ³   ³       ³       GeometryCompressionUtils.js
+³   ³   ³       ³       GeometryUtils.js
+³   ³   ³       ³       GPUStatsPanel.js
+³   ³   ³       ³       LDrawUtils.js
+³   ³   ³       ³       PackedPhongMaterial.js
+³   ³   ³       ³       SceneUtils.js
+³   ³   ³       ³       ShadowMapViewer.js
+³   ³   ³       ³       SkeletonUtils.js
+³   ³   ³       ³       SortUtils.js
+³   ³   ³       ³       TextureUtils.js
+³   ³   ³       ³       UVsDebug.js
+³   ³   ³       ³       WorkerPool.js
+³   ³   ³       ³       
+³   ³   ³       ÀÄÄÄwebxr
+³   ³   ³               ARButton.js
+³   ³   ³               OculusHandModel.js
+³   ³   ³               OculusHandPointerModel.js
+³   ³   ³               Text2D.js
+³   ³   ³               VRButton.js
+³   ³   ³               XRButton.js
+³   ³   ³               XRControllerModelFactory.js
+³   ³   ³               XREstimatedLight.js
+³   ³   ³               XRHandMeshModel.js
+³   ³   ³               XRHandModelFactory.js
+³   ³   ³               XRHandPrimitiveModel.js
+³   ³   ³               XRPlanes.js
+³   ³   ³               
+³   ³   ÀÄÄÄsrc
+³   ³       ³   constants.js
+³   ³       ³   Three.js
+³   ³       ³   Three.Legacy.js
+³   ³       ³   utils.js
+³   ³       ³   
+³   ³       ÃÄÄÄanimation
+³   ³       ³   ³   AnimationAction.js
+³   ³       ³   ³   AnimationClip.js
+³   ³       ³   ³   AnimationMixer.js
+³   ³       ³   ³   AnimationObjectGroup.js
+³   ³       ³   ³   AnimationUtils.js
+³   ³       ³   ³   KeyframeTrack.js
+³   ³       ³   ³   PropertyBinding.js
+³   ³       ³   ³   PropertyMixer.js
+³   ³       ³   ³   
+³   ³       ³   ÀÄÄÄtracks
+³   ³       ³           BooleanKeyframeTrack.js
+³   ³       ³           ColorKeyframeTrack.js
+³   ³       ³           NumberKeyframeTrack.js
+³   ³       ³           QuaternionKeyframeTrack.js
+³   ³       ³           StringKeyframeTrack.js
+³   ³       ³           VectorKeyframeTrack.js
+³   ³       ³           
+³   ³       ÃÄÄÄaudio
+³   ³       ³       Audio.js
+³   ³       ³       AudioAnalyser.js
+³   ³       ³       AudioContext.js
+³   ³       ³       AudioListener.js
+³   ³       ³       PositionalAudio.js
+³   ³       ³       
+³   ³       ÃÄÄÄcameras
+³   ³       ³       ArrayCamera.js
+³   ³       ³       Camera.js
+³   ³       ³       CubeCamera.js
+³   ³       ³       OrthographicCamera.js
+³   ³       ³       PerspectiveCamera.js
+³   ³       ³       StereoCamera.js
+³   ³       ³       
+³   ³       ÃÄÄÄcore
+³   ³       ³       BufferAttribute.js
+³   ³       ³       BufferGeometry.js
+³   ³       ³       Clock.js
+³   ³       ³       EventDispatcher.js
+³   ³       ³       GLBufferAttribute.js
+³   ³       ³       InstancedBufferAttribute.js
+³   ³       ³       InstancedBufferGeometry.js
+³   ³       ³       InstancedInterleavedBuffer.js
+³   ³       ³       InterleavedBuffer.js
+³   ³       ³       InterleavedBufferAttribute.js
+³   ³       ³       Layers.js
+³   ³       ³       Object3D.js
+³   ³       ³       Raycaster.js
+³   ³       ³       RenderTarget.js
+³   ³       ³       Uniform.js
+³   ³       ³       UniformsGroup.js
+³   ³       ³       
+³   ³       ÃÄÄÄextras
+³   ³       ³   ³   DataUtils.js
+³   ³       ³   ³   Earcut.js
+³   ³       ³   ³   ImageUtils.js
+³   ³       ³   ³   PMREMGenerator.js
+³   ³       ³   ³   ShapeUtils.js
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄcore
+³   ³       ³   ³       Curve.js
+³   ³       ³   ³       CurvePath.js
+³   ³       ³   ³       Interpolations.js
+³   ³       ³   ³       Path.js
+³   ³       ³   ³       Shape.js
+³   ³       ³   ³       ShapePath.js
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄcurves
+³   ³       ³           ArcCurve.js
+³   ³       ³           CatmullRomCurve3.js
+³   ³       ³           CubicBezierCurve.js
+³   ³       ³           CubicBezierCurve3.js
+³   ³       ³           Curves.js
+³   ³       ³           EllipseCurve.js
+³   ³       ³           LineCurve.js
+³   ³       ³           LineCurve3.js
+³   ³       ³           QuadraticBezierCurve.js
+³   ³       ³           QuadraticBezierCurve3.js
+³   ³       ³           SplineCurve.js
+³   ³       ³           
+³   ³       ÃÄÄÄgeometries
+³   ³       ³       BoxGeometry.js
+³   ³       ³       CapsuleGeometry.js
+³   ³       ³       CircleGeometry.js
+³   ³       ³       ConeGeometry.js
+³   ³       ³       CylinderGeometry.js
+³   ³       ³       DodecahedronGeometry.js
+³   ³       ³       EdgesGeometry.js
+³   ³       ³       ExtrudeGeometry.js
+³   ³       ³       Geometries.js
+³   ³       ³       IcosahedronGeometry.js
+³   ³       ³       LatheGeometry.js
+³   ³       ³       OctahedronGeometry.js
+³   ³       ³       PlaneGeometry.js
+³   ³       ³       PolyhedronGeometry.js
+³   ³       ³       RingGeometry.js
+³   ³       ³       ShapeGeometry.js
+³   ³       ³       SphereGeometry.js
+³   ³       ³       TetrahedronGeometry.js
+³   ³       ³       TorusGeometry.js
+³   ³       ³       TorusKnotGeometry.js
+³   ³       ³       TubeGeometry.js
+³   ³       ³       WireframeGeometry.js
+³   ³       ³       
+³   ³       ÃÄÄÄhelpers
+³   ³       ³       ArrowHelper.js
+³   ³       ³       AxesHelper.js
+³   ³       ³       Box3Helper.js
+³   ³       ³       BoxHelper.js
+³   ³       ³       CameraHelper.js
+³   ³       ³       DirectionalLightHelper.js
+³   ³       ³       GridHelper.js
+³   ³       ³       HemisphereLightHelper.js
+³   ³       ³       PlaneHelper.js
+³   ³       ³       PointLightHelper.js
+³   ³       ³       PolarGridHelper.js
+³   ³       ³       SkeletonHelper.js
+³   ³       ³       SpotLightHelper.js
+³   ³       ³       
+³   ³       ÃÄÄÄlights
+³   ³       ³       AmbientLight.js
+³   ³       ³       DirectionalLight.js
+³   ³       ³       DirectionalLightShadow.js
+³   ³       ³       HemisphereLight.js
+³   ³       ³       Light.js
+³   ³       ³       LightProbe.js
+³   ³       ³       LightShadow.js
+³   ³       ³       PointLight.js
+³   ³       ³       PointLightShadow.js
+³   ³       ³       RectAreaLight.js
+³   ³       ³       SpotLight.js
+³   ³       ³       SpotLightShadow.js
+³   ³       ³       
+³   ³       ÃÄÄÄloaders
+³   ³       ³       AnimationLoader.js
+³   ³       ³       AudioLoader.js
+³   ³       ³       BufferGeometryLoader.js
+³   ³       ³       Cache.js
+³   ³       ³       CompressedTextureLoader.js
+³   ³       ³       CubeTextureLoader.js
+³   ³       ³       DataTextureLoader.js
+³   ³       ³       FileLoader.js
+³   ³       ³       ImageBitmapLoader.js
+³   ³       ³       ImageLoader.js
+³   ³       ³       Loader.js
+³   ³       ³       LoaderUtils.js
+³   ³       ³       LoadingManager.js
+³   ³       ³       MaterialLoader.js
+³   ³       ³       ObjectLoader.js
+³   ³       ³       TextureLoader.js
+³   ³       ³       
+³   ³       ÃÄÄÄmaterials
+³   ³       ³       LineBasicMaterial.js
+³   ³       ³       LineDashedMaterial.js
+³   ³       ³       Material.js
+³   ³       ³       Materials.js
+³   ³       ³       MeshBasicMaterial.js
+³   ³       ³       MeshDepthMaterial.js
+³   ³       ³       MeshDistanceMaterial.js
+³   ³       ³       MeshLambertMaterial.js
+³   ³       ³       MeshMatcapMaterial.js
+³   ³       ³       MeshNormalMaterial.js
+³   ³       ³       MeshPhongMaterial.js
+³   ³       ³       MeshPhysicalMaterial.js
+³   ³       ³       MeshStandardMaterial.js
+³   ³       ³       MeshToonMaterial.js
+³   ³       ³       PointsMaterial.js
+³   ³       ³       RawShaderMaterial.js
+³   ³       ³       ShaderMaterial.js
+³   ³       ³       ShadowMaterial.js
+³   ³       ³       SpriteMaterial.js
+³   ³       ³       
+³   ³       ÃÄÄÄmath
+³   ³       ³   ³   Box2.js
+³   ³       ³   ³   Box3.js
+³   ³       ³   ³   Color.js
+³   ³       ³   ³   ColorManagement.js
+³   ³       ³   ³   Cylindrical.js
+³   ³       ³   ³   Euler.js
+³   ³       ³   ³   Frustum.js
+³   ³       ³   ³   Interpolant.js
+³   ³       ³   ³   Line3.js
+³   ³       ³   ³   MathUtils.js
+³   ³       ³   ³   Matrix3.js
+³   ³       ³   ³   Matrix4.js
+³   ³       ³   ³   Plane.js
+³   ³       ³   ³   Quaternion.js
+³   ³       ³   ³   Ray.js
+³   ³       ³   ³   Sphere.js
+³   ³       ³   ³   Spherical.js
+³   ³       ³   ³   SphericalHarmonics3.js
+³   ³       ³   ³   Triangle.js
+³   ³       ³   ³   Vector2.js
+³   ³       ³   ³   Vector3.js
+³   ³       ³   ³   Vector4.js
+³   ³       ³   ³   
+³   ³       ³   ÀÄÄÄinterpolants
+³   ³       ³           CubicInterpolant.js
+³   ³       ³           DiscreteInterpolant.js
+³   ³       ³           LinearInterpolant.js
+³   ³       ³           QuaternionLinearInterpolant.js
+³   ³       ³           
+³   ³       ÃÄÄÄobjects
+³   ³       ³       BatchedMesh.js
+³   ³       ³       Bone.js
+³   ³       ³       Group.js
+³   ³       ³       InstancedMesh.js
+³   ³       ³       Line.js
+³   ³       ³       LineLoop.js
+³   ³       ³       LineSegments.js
+³   ³       ³       LOD.js
+³   ³       ³       Mesh.js
+³   ³       ³       Points.js
+³   ³       ³       Skeleton.js
+³   ³       ³       SkinnedMesh.js
+³   ³       ³       Sprite.js
+³   ³       ³       
+³   ³       ÃÄÄÄrenderers
+³   ³       ³   ³   WebGL3DRenderTarget.js
+³   ³       ³   ³   WebGLArrayRenderTarget.js
+³   ³       ³   ³   WebGLCubeRenderTarget.js
+³   ³       ³   ³   WebGLRenderer.js
+³   ³       ³   ³   WebGLRenderTarget.js
+³   ³       ³   ³   
+³   ³       ³   ÃÄÄÄshaders
+³   ³       ³   ³   ³   ShaderChunk.js
+³   ³       ³   ³   ³   ShaderLib.js
+³   ³       ³   ³   ³   UniformsLib.js
+³   ³       ³   ³   ³   UniformsUtils.js
+³   ³       ³   ³   ³   
+³   ³       ³   ³   ÃÄÄÄShaderChunk
+³   ³       ³   ³   ³       alphahash_fragment.glsl.js
+³   ³       ³   ³   ³       alphahash_pars_fragment.glsl.js
+³   ³       ³   ³   ³       alphamap_fragment.glsl.js
+³   ³       ³   ³   ³       alphamap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       alphatest_fragment.glsl.js
+³   ³       ³   ³   ³       alphatest_pars_fragment.glsl.js
+³   ³       ³   ³   ³       aomap_fragment.glsl.js
+³   ³       ³   ³   ³       aomap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       batching_pars_vertex.glsl.js
+³   ³       ³   ³   ³       batching_vertex.glsl.js
+³   ³       ³   ³   ³       beginnormal_vertex.glsl.js
+³   ³       ³   ³   ³       begin_vertex.glsl.js
+³   ³       ³   ³   ³       bsdfs.glsl.js
+³   ³       ³   ³   ³       bumpmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       clearcoat_normal_fragment_begin.glsl.js
+³   ³       ³   ³   ³       clearcoat_normal_fragment_maps.glsl.js
+³   ³       ³   ³   ³       clearcoat_pars_fragment.glsl.js
+³   ³       ³   ³   ³       clipping_planes_fragment.glsl.js
+³   ³       ³   ³   ³       clipping_planes_pars_fragment.glsl.js
+³   ³       ³   ³   ³       clipping_planes_pars_vertex.glsl.js
+³   ³       ³   ³   ³       clipping_planes_vertex.glsl.js
+³   ³       ³   ³   ³       colorspace_fragment.glsl.js
+³   ³       ³   ³   ³       colorspace_pars_fragment.glsl.js
+³   ³       ³   ³   ³       color_fragment.glsl.js
+³   ³       ³   ³   ³       color_pars_fragment.glsl.js
+³   ³       ³   ³   ³       color_pars_vertex.glsl.js
+³   ³       ³   ³   ³       color_vertex.glsl.js
+³   ³       ³   ³   ³       common.glsl.js
+³   ³       ³   ³   ³       cube_uv_reflection_fragment.glsl.js
+³   ³       ³   ³   ³       defaultnormal_vertex.glsl.js
+³   ³       ³   ³   ³       default_fragment.glsl.js
+³   ³       ³   ³   ³       default_vertex.glsl.js
+³   ³       ³   ³   ³       displacementmap_pars_vertex.glsl.js
+³   ³       ³   ³   ³       displacementmap_vertex.glsl.js
+³   ³       ³   ³   ³       dithering_fragment.glsl.js
+³   ³       ³   ³   ³       dithering_pars_fragment.glsl.js
+³   ³       ³   ³   ³       emissivemap_fragment.glsl.js
+³   ³       ³   ³   ³       emissivemap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       envmap_common_pars_fragment.glsl.js
+³   ³       ³   ³   ³       envmap_fragment.glsl.js
+³   ³       ³   ³   ³       envmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       envmap_pars_vertex.glsl.js
+³   ³       ³   ³   ³       envmap_physical_pars_fragment.glsl.js
+³   ³       ³   ³   ³       envmap_vertex.glsl.js
+³   ³       ³   ³   ³       fog_fragment.glsl.js
+³   ³       ³   ³   ³       fog_pars_fragment.glsl.js
+³   ³       ³   ³   ³       fog_pars_vertex.glsl.js
+³   ³       ³   ³   ³       fog_vertex.glsl.js
+³   ³       ³   ³   ³       gradientmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       iridescence_fragment.glsl.js
+³   ³       ³   ³   ³       iridescence_pars_fragment.glsl.js
+³   ³       ³   ³   ³       lightmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       lights_fragment_begin.glsl.js
+³   ³       ³   ³   ³       lights_fragment_end.glsl.js
+³   ³       ³   ³   ³       lights_fragment_maps.glsl.js
+³   ³       ³   ³   ³       lights_lambert_fragment.glsl.js
+³   ³       ³   ³   ³       lights_lambert_pars_fragment.glsl.js
+³   ³       ³   ³   ³       lights_pars_begin.glsl.js
+³   ³       ³   ³   ³       lights_phong_fragment.glsl.js
+³   ³       ³   ³   ³       lights_phong_pars_fragment.glsl.js
+³   ³       ³   ³   ³       lights_physical_fragment.glsl.js
+³   ³       ³   ³   ³       lights_physical_pars_fragment.glsl.js
+³   ³       ³   ³   ³       lights_toon_fragment.glsl.js
+³   ³       ³   ³   ³       lights_toon_pars_fragment.glsl.js
+³   ³       ³   ³   ³       logdepthbuf_fragment.glsl.js
+³   ³       ³   ³   ³       logdepthbuf_pars_fragment.glsl.js
+³   ³       ³   ³   ³       logdepthbuf_pars_vertex.glsl.js
+³   ³       ³   ³   ³       logdepthbuf_vertex.glsl.js
+³   ³       ³   ³   ³       map_fragment.glsl.js
+³   ³       ³   ³   ³       map_pars_fragment.glsl.js
+³   ³       ³   ³   ³       map_particle_fragment.glsl.js
+³   ³       ³   ³   ³       map_particle_pars_fragment.glsl.js
+³   ³       ³   ³   ³       metalnessmap_fragment.glsl.js
+³   ³       ³   ³   ³       metalnessmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       morphcolor_vertex.glsl.js
+³   ³       ³   ³   ³       morphinstance_vertex.glsl.js
+³   ³       ³   ³   ³       morphnormal_vertex.glsl.js
+³   ³       ³   ³   ³       morphtarget_pars_vertex.glsl.js
+³   ³       ³   ³   ³       morphtarget_vertex.glsl.js
+³   ³       ³   ³   ³       normalmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       normal_fragment_begin.glsl.js
+³   ³       ³   ³   ³       normal_fragment_maps.glsl.js
+³   ³       ³   ³   ³       normal_pars_fragment.glsl.js
+³   ³       ³   ³   ³       normal_pars_vertex.glsl.js
+³   ³       ³   ³   ³       normal_vertex.glsl.js
+³   ³       ³   ³   ³       opaque_fragment.glsl.js
+³   ³       ³   ³   ³       packing.glsl.js
+³   ³       ³   ³   ³       premultiplied_alpha_fragment.glsl.js
+³   ³       ³   ³   ³       project_vertex.glsl.js
+³   ³       ³   ³   ³       roughnessmap_fragment.glsl.js
+³   ³       ³   ³   ³       roughnessmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       shadowmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       shadowmap_pars_vertex.glsl.js
+³   ³       ³   ³   ³       shadowmap_vertex.glsl.js
+³   ³       ³   ³   ³       shadowmask_pars_fragment.glsl.js
+³   ³       ³   ³   ³       skinbase_vertex.glsl.js
+³   ³       ³   ³   ³       skinning_pars_vertex.glsl.js
+³   ³       ³   ³   ³       skinning_vertex.glsl.js
+³   ³       ³   ³   ³       skinnormal_vertex.glsl.js
+³   ³       ³   ³   ³       specularmap_fragment.glsl.js
+³   ³       ³   ³   ³       specularmap_pars_fragment.glsl.js
+³   ³       ³   ³   ³       tonemapping_fragment.glsl.js
+³   ³       ³   ³   ³       tonemapping_pars_fragment.glsl.js
+³   ³       ³   ³   ³       transmission_fragment.glsl.js
+³   ³       ³   ³   ³       transmission_pars_fragment.glsl.js
+³   ³       ³   ³   ³       uv_pars_fragment.glsl.js
+³   ³       ³   ³   ³       uv_pars_vertex.glsl.js
+³   ³       ³   ³   ³       uv_vertex.glsl.js
+³   ³       ³   ³   ³       worldpos_vertex.glsl.js
+³   ³       ³   ³   ³       
+³   ³       ³   ³   ÀÄÄÄShaderLib
+³   ³       ³   ³           background.glsl.js
+³   ³       ³   ³           backgroundCube.glsl.js
+³   ³       ³   ³           cube.glsl.js
+³   ³       ³   ³           depth.glsl.js
+³   ³       ³   ³           distanceRGBA.glsl.js
+³   ³       ³   ³           equirect.glsl.js
+³   ³       ³   ³           linedashed.glsl.js
+³   ³       ³   ³           meshbasic.glsl.js
+³   ³       ³   ³           meshlambert.glsl.js
+³   ³       ³   ³           meshmatcap.glsl.js
+³   ³       ³   ³           meshnormal.glsl.js
+³   ³       ³   ³           meshphong.glsl.js
+³   ³       ³   ³           meshphysical.glsl.js
+³   ³       ³   ³           meshtoon.glsl.js
+³   ³       ³   ³           points.glsl.js
+³   ³       ³   ³           shadow.glsl.js
+³   ³       ³   ³           sprite.glsl.js
+³   ³       ³   ³           vsm.glsl.js
+³   ³       ³   ³           
+³   ³       ³   ÃÄÄÄwebgl
+³   ³       ³   ³       WebGLAnimation.js
+³   ³       ³   ³       WebGLAttributes.js
+³   ³       ³   ³       WebGLBackground.js
+³   ³       ³   ³       WebGLBindingStates.js
+³   ³       ³   ³       WebGLBufferRenderer.js
+³   ³       ³   ³       WebGLCapabilities.js
+³   ³       ³   ³       WebGLClipping.js
+³   ³       ³   ³       WebGLCubeMaps.js
+³   ³       ³   ³       WebGLCubeUVMaps.js
+³   ³       ³   ³       WebGLExtensions.js
+³   ³       ³   ³       WebGLGeometries.js
+³   ³       ³   ³       WebGLIndexedBufferRenderer.js
+³   ³       ³   ³       WebGLInfo.js
+³   ³       ³   ³       WebGLLights.js
+³   ³       ³   ³       WebGLMaterials.js
+³   ³       ³   ³       WebGLMorphtargets.js
+³   ³       ³   ³       WebGLObjects.js
+³   ³       ³   ³       WebGLProgram.js
+³   ³       ³   ³       WebGLPrograms.js
+³   ³       ³   ³       WebGLProperties.js
+³   ³       ³   ³       WebGLRenderLists.js
+³   ³       ³   ³       WebGLRenderStates.js
+³   ³       ³   ³       WebGLShader.js
+³   ³       ³   ³       WebGLShaderCache.js
+³   ³       ³   ³       WebGLShadowMap.js
+³   ³       ³   ³       WebGLState.js
+³   ³       ³   ³       WebGLTextures.js
+³   ³       ³   ³       WebGLUniforms.js
+³   ³       ³   ³       WebGLUniformsGroups.js
+³   ³       ³   ³       WebGLUtils.js
+³   ³       ³   ³       
+³   ³       ³   ÀÄÄÄwebxr
+³   ³       ³           WebXRController.js
+³   ³       ³           WebXRDepthSensing.js
+³   ³       ³           WebXRManager.js
+³   ³       ³           
+³   ³       ÃÄÄÄscenes
+³   ³       ³       Fog.js
+³   ³       ³       FogExp2.js
+³   ³       ³       Scene.js
+³   ³       ³       
+³   ³       ÀÄÄÄtextures
+³   ³               CanvasTexture.js
+³   ³               CompressedArrayTexture.js
+³   ³               CompressedCubeTexture.js
+³   ³               CompressedTexture.js
+³   ³               CubeTexture.js
+³   ³               Data3DTexture.js
+³   ³               DataArrayTexture.js
+³   ³               DataTexture.js
+³   ³               DepthTexture.js
+³   ³               FramebufferTexture.js
+³   ³               Source.js
+³   ³               Texture.js
+³   ³               VideoTexture.js
+³   ³               
+³   ÃÄÄÄtypescript
+³   ³   ³   LICENSE.txt
+³   ³   ³   package.json
+³   ³   ³   README.md
+³   ³   ³   SECURITY.md
+³   ³   ³   ThirdPartyNoticeText.txt
+³   ³   ³   
+³   ³   ÃÄÄÄbin
+³   ³   ³       tsc
+³   ³   ³       tsserver
+³   ³   ³       
+³   ³   ÀÄÄÄlib
+³   ³       ³   lib.d.ts
+³   ³       ³   lib.decorators.d.ts
+³   ³       ³   lib.decorators.legacy.d.ts
+³   ³       ³   lib.dom.asynciterable.d.ts
+³   ³       ³   lib.dom.d.ts
+³   ³       ³   lib.dom.iterable.d.ts
+³   ³       ³   lib.es2015.collection.d.ts
+³   ³       ³   lib.es2015.core.d.ts
+³   ³       ³   lib.es2015.d.ts
+³   ³       ³   lib.es2015.generator.d.ts
+³   ³       ³   lib.es2015.iterable.d.ts
+³   ³       ³   lib.es2015.promise.d.ts
+³   ³       ³   lib.es2015.proxy.d.ts
+³   ³       ³   lib.es2015.reflect.d.ts
+³   ³       ³   lib.es2015.symbol.d.ts
+³   ³       ³   lib.es2015.symbol.wellknown.d.ts
+³   ³       ³   lib.es2016.array.include.d.ts
+³   ³       ³   lib.es2016.d.ts
+³   ³       ³   lib.es2016.full.d.ts
+³   ³       ³   lib.es2016.intl.d.ts
+³   ³       ³   lib.es2017.arraybuffer.d.ts
+³   ³       ³   lib.es2017.d.ts
+³   ³       ³   lib.es2017.date.d.ts
+³   ³       ³   lib.es2017.full.d.ts
+³   ³       ³   lib.es2017.intl.d.ts
+³   ³       ³   lib.es2017.object.d.ts
+³   ³       ³   lib.es2017.sharedmemory.d.ts
+³   ³       ³   lib.es2017.string.d.ts
+³   ³       ³   lib.es2017.typedarrays.d.ts
+³   ³       ³   lib.es2018.asyncgenerator.d.ts
+³   ³       ³   lib.es2018.asynciterable.d.ts
+³   ³       ³   lib.es2018.d.ts
+³   ³       ³   lib.es2018.full.d.ts
+³   ³       ³   lib.es2018.intl.d.ts
+³   ³       ³   lib.es2018.promise.d.ts
+³   ³       ³   lib.es2018.regexp.d.ts
+³   ³       ³   lib.es2019.array.d.ts
+³   ³       ³   lib.es2019.d.ts
+³   ³       ³   lib.es2019.full.d.ts
+³   ³       ³   lib.es2019.intl.d.ts
+³   ³       ³   lib.es2019.object.d.ts
+³   ³       ³   lib.es2019.string.d.ts
+³   ³       ³   lib.es2019.symbol.d.ts
+³   ³       ³   lib.es2020.bigint.d.ts
+³   ³       ³   lib.es2020.d.ts
+³   ³       ³   lib.es2020.date.d.ts
+³   ³       ³   lib.es2020.full.d.ts
+³   ³       ³   lib.es2020.intl.d.ts
+³   ³       ³   lib.es2020.number.d.ts
+³   ³       ³   lib.es2020.promise.d.ts
+³   ³       ³   lib.es2020.sharedmemory.d.ts
+³   ³       ³   lib.es2020.string.d.ts
+³   ³       ³   lib.es2020.symbol.wellknown.d.ts
+³   ³       ³   lib.es2021.d.ts
+³   ³       ³   lib.es2021.full.d.ts
+³   ³       ³   lib.es2021.intl.d.ts
+³   ³       ³   lib.es2021.promise.d.ts
+³   ³       ³   lib.es2021.string.d.ts
+³   ³       ³   lib.es2021.weakref.d.ts
+³   ³       ³   lib.es2022.array.d.ts
+³   ³       ³   lib.es2022.d.ts
+³   ³       ³   lib.es2022.error.d.ts
+³   ³       ³   lib.es2022.full.d.ts
+³   ³       ³   lib.es2022.intl.d.ts
+³   ³       ³   lib.es2022.object.d.ts
+³   ³       ³   lib.es2022.regexp.d.ts
+³   ³       ³   lib.es2022.string.d.ts
+³   ³       ³   lib.es2023.array.d.ts
+³   ³       ³   lib.es2023.collection.d.ts
+³   ³       ³   lib.es2023.d.ts
+³   ³       ³   lib.es2023.full.d.ts
+³   ³       ³   lib.es2023.intl.d.ts
+³   ³       ³   lib.es2024.arraybuffer.d.ts
+³   ³       ³   lib.es2024.collection.d.ts
+³   ³       ³   lib.es2024.d.ts
+³   ³       ³   lib.es2024.full.d.ts
+³   ³       ³   lib.es2024.object.d.ts
+³   ³       ³   lib.es2024.promise.d.ts
+³   ³       ³   lib.es2024.regexp.d.ts
+³   ³       ³   lib.es2024.sharedmemory.d.ts
+³   ³       ³   lib.es2024.string.d.ts
+³   ³       ³   lib.es5.d.ts
+³   ³       ³   lib.es6.d.ts
+³   ³       ³   lib.esnext.array.d.ts
+³   ³       ³   lib.esnext.collection.d.ts
+³   ³       ³   lib.esnext.d.ts
+³   ³       ³   lib.esnext.decorators.d.ts
+³   ³       ³   lib.esnext.disposable.d.ts
+³   ³       ³   lib.esnext.error.d.ts
+³   ³       ³   lib.esnext.float16.d.ts
+³   ³       ³   lib.esnext.full.d.ts
+³   ³       ³   lib.esnext.intl.d.ts
+³   ³       ³   lib.esnext.iterator.d.ts
+³   ³       ³   lib.esnext.promise.d.ts
+³   ³       ³   lib.esnext.sharedmemory.d.ts
+³   ³       ³   lib.scripthost.d.ts
+³   ³       ³   lib.webworker.asynciterable.d.ts
+³   ³       ³   lib.webworker.d.ts
+³   ³       ³   lib.webworker.importscripts.d.ts
+³   ³       ³   lib.webworker.iterable.d.ts
+³   ³       ³   tsc.js
+³   ³       ³   tsserver.js
+³   ³       ³   tsserverlibrary.d.ts
+³   ³       ³   tsserverlibrary.js
+³   ³       ³   typescript.d.ts
+³   ³       ³   typescript.js
+³   ³       ³   typesMap.json
+³   ³       ³   typingsInstaller.js
+³   ³       ³   watchGuard.js
+³   ³       ³   _tsc.js
+³   ³       ³   _tsserver.js
+³   ³       ³   _typingsInstaller.js
+³   ³       ³   
+³   ³       ÃÄÄÄcs
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄde
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄes
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄfr
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄit
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄja
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄko
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄpl
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄpt-br
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄru
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄtr
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÃÄÄÄzh-cn
+³   ³       ³       diagnosticMessages.generated.json
+³   ³       ³       
+³   ³       ÀÄÄÄzh-tw
+³   ³               diagnosticMessages.generated.json
+³   ³               
+³   ÀÄÄÄvite
+³       ³   client.d.ts
+³       ³   index.cjs
+³       ³   index.d.cts
+³       ³   LICENSE.md
+³       ³   package.json
+³       ³   README.md
+³       ³   
+³       ÃÄÄÄbin
+³       ³       openChrome.applescript
+³       ³       vite.js
+³       ³       
+³       ÃÄÄÄdist
+³       ³   ÃÄÄÄclient
+³       ³   ³       client.mjs
+³       ³   ³       env.mjs
+³       ³   ³       
+³       ³   ÃÄÄÄnode
+³       ³   ³   ³   cli.js
+³       ³   ³   ³   constants.js
+³       ³   ³   ³   index.d.ts
+³       ³   ³   ³   index.js
+³       ³   ³   ³   runtime.d.ts
+³       ³   ³   ³   runtime.js
+³       ³   ³   ³   types.d-aGj9QkWt.d.ts
+³       ³   ³   ³   
+³       ³   ³   ÀÄÄÄchunks
+³       ³   ³           dep-BB45zftN.js
+³       ³   ³           dep-BK3b2jBa.js
+³       ³   ³           dep-D-7KCb9p.js
+³       ³   ³           dep-Dnp7gl8U.js
+³       ³   ³           dep-IQS-Za7F.js
+³       ³   ³           
+³       ³   ÀÄÄÄnode-cjs
+³       ³           publicUtils.cjs
+³       ³           
+³       ÀÄÄÄtypes
+³               customEvent.d.ts
+³               hmrPayload.d.ts
+³               hot.d.ts
+³               import-meta.d.ts
+³               importGlob.d.ts
+³               importMeta.d.ts
+³               metadata.d.ts
+³               package.json
+³               
+ÀÄÄÄsrc
+        main.ts
+        
